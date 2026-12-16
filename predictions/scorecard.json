@@ -1,0 +1,86 @@
+{
+  "aggregates": [
+    {
+      "topic": "ETH",
+      "source": "kalshi",
+      "markets_tracked": 1,
+      "total_snapshots": 31,
+      "avg_mae": 76.64,
+      "avg_mape": 4.73,
+      "avg_brier": null
+    },
+    {
+      "topic": "WTI Oil",
+      "source": "kalshi",
+      "markets_tracked": 1,
+      "total_snapshots": 24,
+      "avg_mae": 0.1,
+      "avg_mape": 0.13,
+      "avg_brier": null
+    }
+  ],
+  "markets": [
+    {
+      "event_ticker": "KALSHI-WTI-DAILY",
+      "series_ticker": "KXWTI",
+      "title": "WTI Crude Oil ($/bbl)",
+      "topic": "WTI Oil",
+      "status": "active",
+      "close_time": "2026-12-16T19:30:00Z",
+      "snapshots_count": 24,
+      "latest_date": "2026-12-16",
+      "latest_implied": 75.5125,
+      "latest_actual": 75.9,
+      "latest_diff": -0.39,
+      "latest_pct_diff": -0.51,
+      "mae": 0.1,
+      "mape": 0.13,
+      "brier_score": null,
+      "checkpoints": {
+        "30d": null,
+        "7d": {
+          "date": "2026-12-09",
+          "implied_value": 82.165,
+          "actual_value": 82.15,
+          "diff": 0.02,
+          "pct_diff": 0.02
+        },
+        "1d": {
+          "date": "2026-12-15",
+          "implied_value": 77.3025,
+          "actual_value": 77.27,
+          "diff": 0.03,
+          "pct_diff": 0.04
+        }
+      }
+    },
+    {
+      "event_ticker": "KXETHY-27JAN0100",
+      "series_ticker": "KXETHY",
+      "title": "ETH price on Jan 1, 2027?",
+      "topic": "ETH",
+      "status": "active",
+      "close_time": "2027-01-01T05:00:00Z",
+      "snapshots_count": 31,
+      "latest_date": "2026-12-16",
+      "latest_implied": 1406.5269,
+      "latest_actual": 1379.0,
+      "latest_diff": 27.53,
+      "latest_pct_diff": 2.0,
+      "mae": 76.64,
+      "mape": 4.73,
+      "brier_score": null,
+      "checkpoints": {
+        "30d": {
+          "date": "2026-12-02",
+          "implied_value": 1726.2917,
+          "actual_value": 1661.8703326442437,
+          "diff": 64.42,
+          "pct_diff": 3.88
+        },
+        "7d": null,
+        "1d": null
+      }
+    }
+  ]
+}
