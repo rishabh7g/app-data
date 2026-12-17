@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2026-12-17T19:30:00Z",
     "result_value": null,
-    "updated_at": "2026-12-17T00:05:34.661220+00:00"
+    "updated_at": "2026-12-17T02:10:05.713372+00:00"
   },
   "snapshots": [
     {
@@ -351,14 +351,14 @@
     {
       "id": 557,
       "date_str": "2026-12-17",
-      "ts": 1797465900,
+      "ts": 1797473372,
       "source": "kalshi",
       "topic": "WTI Oil",
       "event_ticker": "KALSHI-WTI-DAILY",
-      "implied_value": 78.2925,
-      "actual_value": 78.8,
-      "volume": 3193.39,
-      "avg_spread": 0.0124,
+      "implied_value": 78.6875,
+      "actual_value": 79.19,
+      "volume": 3770.82,
+      "avg_spread": 0.0104,
       "low_liquidity": 1,
       "raw_prob_sum": 1.0
     }
@@ -384,7 +384,7 @@
       "reading_text": "-0.10% monthly rise",
       "impact_text": "Eases Fed hike pressure",
       "impact_direction": "up",
-      "raw_value": -0.1035
+      "raw_value": -0.105
     },
     {
       "id": 290,

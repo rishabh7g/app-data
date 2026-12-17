@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2027-01-01T05:00:00Z",
     "result_value": null,
-    "updated_at": "2026-12-17T00:05:01.828098+00:00"
+    "updated_at": "2026-12-17T02:09:33.350121+00:00"
   },
   "snapshots": [
     {
@@ -449,16 +449,16 @@
     {
       "id": 556,
       "date_str": "2026-12-17",
-      "ts": 1797465900,
+      "ts": 1797473372,
       "source": "kalshi",
       "topic": "ETH",
       "event_ticker": "KXETHY-27JAN0100",
-      "implied_value": 1369.9237,
-      "actual_value": 1360.3,
-      "volume": 13234529.77,
-      "avg_spread": 0.0083,
+      "implied_value": 1381.6706,
+      "actual_value": 1389.86,
+      "volume": 13234640.87,
+      "avg_spread": 0.0046,
       "low_liquidity": 0,
-      "raw_prob_sum": 1.0105
+      "raw_prob_sum": 0.9925
     }
   ],
   "signals": [
@@ -468,10 +468,10 @@
       "signal_key": "btc_outlook",
       "date_str": "2026-12-17",
       "label": "Bitcoin Outlook \u00b7 Year-End",
-      "reading_text": "$44,293 (+0.6% vs. today)",
+      "reading_text": "$45,080 (+0.5% vs. today)",
       "impact_text": "Neutral for ETH",
       "impact_direction": "neutral",
-      "raw_value": 44293.2019
+      "raw_value": 45079.7419
     },
     {
       "id": 281,
@@ -493,7 +493,7 @@
       "reading_text": "-0.10% monthly rise",
       "impact_text": "Cooling prices help ETH",
       "impact_direction": "up",
-      "raw_value": -0.1035
+      "raw_value": -0.105
     }
   ],
   "weekly_insight": {
