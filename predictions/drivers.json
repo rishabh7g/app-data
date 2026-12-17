@@ -50,13 +50,13 @@
           "signal_key": "oil_outlook",
           "date_str": "2026-12-17",
           "label": "WTI Crude Oil \u00b7 Kalshi",
-          "reading_text": "$78.69/bbl (\u20b97,247/bbl)",
+          "reading_text": "$78.85/bbl (\u20b97,262/bbl)",
           "impact_text": "Steady oil \u00b7 neutral for INR",
           "impact_direction": "neutral",
-          "raw_value": 78.6875,
+          "raw_value": 78.8475,
           "prev_raw_value": 82.19,
           "prev_date_str": "2026-12-10",
-          "delta_7d": -3.5025
+          "delta_7d": -3.3425
         }
       ],
       "summary_counts": {
@@ -80,13 +80,13 @@
           "signal_key": "btc_outlook",
           "date_str": "2026-12-17",
           "label": "Bitcoin Outlook \u00b7 Year-End",
-          "reading_text": "$45,080 (+0.5% vs. today)",
+          "reading_text": "$44,994 (flat vs. today)",
           "impact_text": "Neutral for ETH",
           "impact_direction": "neutral",
-          "raw_value": 45079.7419,
+          "raw_value": 44993.7042,
           "prev_raw_value": 50864.6661,
           "prev_date_str": "2026-12-10",
-          "delta_7d": -5784.9242
+          "delta_7d": -5870.9619
         },
         {
           "id": 281,
@@ -115,12 +115,68 @@
           "prev_raw_value": -0.1575,
           "prev_date_str": "2026-12-10",
           "delta_7d": 0.0525
+        },
+        {
+          "id": 321,
+          "topic": "ETH",
+          "signal_key": "recession_2027",
+          "date_str": "2026-12-17",
+          "label": "US Recession Odds \u00b7 2027",
+          "reading_text": "28% chance",
+          "impact_text": "Moderate macro risk",
+          "impact_direction": "neutral",
+          "raw_value": 28.0,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 322,
+          "topic": "ETH",
+          "signal_key": "rate_cut_count",
+          "date_str": "2026-12-17",
+          "label": "Expected Fed Cuts \u00b7 Kalshi",
+          "reading_text": "0.1 cuts priced",
+          "impact_text": "Fewer cuts tighten liquidity",
+          "impact_direction": "down",
+          "raw_value": 0.13,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 325,
+          "topic": "ETH",
+          "signal_key": "us_gdp",
+          "date_str": "2026-12-17",
+          "label": "US Real GDP \u00b7 Jan 2027",
+          "reading_text": "2.0% implied",
+          "impact_text": "Steady growth outlook",
+          "impact_direction": "neutral",
+          "raw_value": 2.0,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 327,
+          "topic": "ETH",
+          "signal_key": "us_payrolls",
+          "date_str": "2026-12-17",
+          "label": "US Payrolls \u00b7 Jan 2027",
+          "reading_text": "+78k jobs implied",
+          "impact_text": "Balanced labor market",
+          "impact_direction": "neutral",
+          "raw_value": 78.5,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
         }
       ],
       "summary_counts": {
         "bullish": 1,
-        "bearish": 1,
-        "neutral": 1
+        "bearish": 2,
+        "neutral": 4
       },
       "ai_forecast": {
         "id": 2,
@@ -129,19 +185,19 @@
         "horizon": "7d",
         "bias": "bearish",
         "confidence": 68,
-        "summary_text": "Persistent Fed rate hike expectations and sharply deteriorating Bitcoin sentiment create strong macro headwinds for Ethereum. While cooling monthly inflation offers mild fundamental support, tight liquidity and broad crypto liquidations will likely pressure ETH downward over the next week.",
-        "invalidation_text": "A rapid decline in January Fed rate hike probabilities below 50% accompanied by sustained institutional crypto inflows.",
-        "baseline_spot": 1389.28,
+        "summary_text": "Heavy Fed rate hike odds and minimal liquidity easing create significant macro headwinds for ETH over the next week, outweighing mild relief from cooling inflation.",
+        "invalidation_text": "A sharp dovish pivot in Fed rate expectations or renewed Bitcoin upward momentum would invalidate this bearish outlook.",
+        "baseline_spot": 1389.84,
         "target_date_str": "2026-12-24",
         "graded_at": null,
         "outcome_spot": null,
         "outcome_pct_change": null,
         "outcome_correct": null,
-        "created_at": "2026-12-17T02:15:28.644853+00:00",
+        "created_at": "2026-12-17T02:24:48.431405+00:00",
         "key_drivers": [
-          "Fed Jan 2027 rate hike expectations (79%) (down)",
-          "Bitcoin year-end target slump (-$5,785 7d change) (down)",
-          "US Jan 2027 deflation projection (-0.10%) (up)"
+          "79% Fed rate hike probability (bearish)",
+          "Negligible rate cuts priced (bearish)",
+          "Cooling monthly inflation prints (bullish)"
         ]
       },
       "ai_track_record": {
@@ -156,19 +212,19 @@
             "horizon": "7d",
             "bias": "bearish",
             "confidence": 68,
-            "summary_text": "Persistent Fed rate hike expectations and sharply deteriorating Bitcoin sentiment create strong macro headwinds for Ethereum. While cooling monthly inflation offers mild fundamental support, tight liquidity and broad crypto liquidations will likely pressure ETH downward over the next week.",
-            "invalidation_text": "A rapid decline in January Fed rate hike probabilities below 50% accompanied by sustained institutional crypto inflows.",
-            "baseline_spot": 1389.28,
+            "summary_text": "Heavy Fed rate hike odds and minimal liquidity easing create significant macro headwinds for ETH over the next week, outweighing mild relief from cooling inflation.",
+            "invalidation_text": "A sharp dovish pivot in Fed rate expectations or renewed Bitcoin upward momentum would invalidate this bearish outlook.",
+            "baseline_spot": 1389.84,
             "target_date_str": "2026-12-24",
             "graded_at": null,
             "outcome_spot": null,
             "outcome_pct_change": null,
             "outcome_correct": null,
-            "created_at": "2026-12-17T02:15:28.644853+00:00",
+            "created_at": "2026-12-17T02:24:48.431405+00:00",
             "key_drivers": [
-              "Fed Jan 2027 rate hike expectations (79%) (down)",
-              "Bitcoin year-end target slump (-$5,785 7d change) (down)",
-              "US Jan 2027 deflation projection (-0.10%) (up)"
+              "79% Fed rate hike probability (bearish)",
+              "Negligible rate cuts priced (bearish)",
+              "Cooling monthly inflation prints (bullish)"
             ]
           }
         ]
@@ -217,12 +273,96 @@
           "prev_raw_value": 425.215,
           "prev_date_str": "2026-12-10",
           "delta_7d": -3.08
+        },
+        {
+          "id": 319,
+          "topic": "WTI Oil",
+          "signal_key": "hormuz_norm",
+          "date_str": "2026-12-17",
+          "label": "Strait of Hormuz Normal \u00b7 Before Jan 1, 2027",
+          "reading_text": "0% chance",
+          "impact_text": "Persistent transit risk supports oil",
+          "impact_direction": "up",
+          "raw_value": 0.0,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 320,
+          "topic": "WTI Oil",
+          "signal_key": "recession_2027",
+          "date_str": "2026-12-17",
+          "label": "US Recession Odds \u00b7 2027",
+          "reading_text": "28% chance",
+          "impact_text": "Moderate recession risk",
+          "impact_direction": "neutral",
+          "raw_value": 28.0,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 323,
+          "topic": "WTI Oil",
+          "signal_key": "rate_cut_count",
+          "date_str": "2026-12-17",
+          "label": "Expected Fed Cuts \u00b7 Kalshi",
+          "reading_text": "0.1 cuts priced",
+          "impact_text": "Tighter policy cools demand",
+          "impact_direction": "down",
+          "raw_value": 0.13,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 324,
+          "topic": "WTI Oil",
+          "signal_key": "us_gdp",
+          "date_str": "2026-12-17",
+          "label": "US Real GDP \u00b7 Jan 2027",
+          "reading_text": "2.0% implied",
+          "impact_text": "Steady growth outlook",
+          "impact_direction": "neutral",
+          "raw_value": 2.0,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 326,
+          "topic": "WTI Oil",
+          "signal_key": "us_payrolls",
+          "date_str": "2026-12-17",
+          "label": "US Payrolls \u00b7 Jan 2027",
+          "reading_text": "+78k jobs implied",
+          "impact_text": "Balanced labor market",
+          "impact_direction": "neutral",
+          "raw_value": 78.5,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 328,
+          "topic": "WTI Oil",
+          "signal_key": "opec_exit",
+          "date_str": "2026-12-17",
+          "label": "OPEC Exit Risk \u00b7 Before Jan 1, 2027",
+          "reading_text": "6% chance",
+          "impact_text": "OPEC cohesion intact",
+          "impact_direction": "neutral",
+          "raw_value": 6.0,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
         }
       ],
       "summary_counts": {
-        "bullish": 1,
-        "bearish": 1,
-        "neutral": 1
+        "bullish": 2,
+        "bearish": 2,
+        "neutral": 5
       },
       "ai_forecast": {
         "id": 1,
@@ -230,20 +370,20 @@
         "date_str": "2026-12-17",
         "horizon": "7d",
         "bias": "neutral",
-        "confidence": 55,
-        "summary_text": "Tightening commercial crude inventories and cooling inflation offset aggressive Fed rate-hike expectations, likely keeping WTI range-bound near $79 over the next seven days.",
-        "invalidation_text": "A severe Persian Gulf shipping disruption or an unexpected dovish Fed repricing would shift bias decisively bullish.",
-        "baseline_spot": 79.17,
+        "confidence": 60,
+        "summary_text": "Severe transit disruptions in the Strait of Hormuz support crude supply premiums, but aggressive Fed rate hike expectations cap demand upside, keeping WTI rangebound over the next week.",
+        "invalidation_text": "A rapid de-escalation in Middle East shipping disruptions would break support and flip the outlook bearish.",
+        "baseline_spot": 79.19,
         "target_date_str": "2026-12-24",
         "graded_at": null,
         "outcome_spot": null,
         "outcome_pct_change": null,
         "outcome_correct": null,
-        "created_at": "2026-12-17T02:15:19.401263+00:00",
+        "created_at": "2026-12-17T02:24:40.977721+00:00",
         "key_drivers": [
-          "Jan 2027 Fed hike odds at 79% (bearish)",
-          "Falling US crude supply forecast (bullish)",
-          "Subdued monthly inflation trend (bullish)"
+          "Strait of Hormuz transit disruption (Bullish)",
+          "Hawkish Fed rate hike outlook (Bearish)",
+          "Declining US crude inventories (Bullish)"
         ]
       },
       "ai_track_record": {
@@ -257,20 +397,20 @@
             "date_str": "2026-12-17",
             "horizon": "7d",
             "bias": "neutral",
-            "confidence": 55,
-            "summary_text": "Tightening commercial crude inventories and cooling inflation offset aggressive Fed rate-hike expectations, likely keeping WTI range-bound near $79 over the next seven days.",
-            "invalidation_text": "A severe Persian Gulf shipping disruption or an unexpected dovish Fed repricing would shift bias decisively bullish.",
-            "baseline_spot": 79.17,
+            "confidence": 60,
+            "summary_text": "Severe transit disruptions in the Strait of Hormuz support crude supply premiums, but aggressive Fed rate hike expectations cap demand upside, keeping WTI rangebound over the next week.",
+            "invalidation_text": "A rapid de-escalation in Middle East shipping disruptions would break support and flip the outlook bearish.",
+            "baseline_spot": 79.19,
             "target_date_str": "2026-12-24",
             "graded_at": null,
             "outcome_spot": null,
             "outcome_pct_change": null,
             "outcome_correct": null,
-            "created_at": "2026-12-17T02:15:19.401263+00:00",
+            "created_at": "2026-12-17T02:24:40.977721+00:00",
             "key_drivers": [
-              "Jan 2027 Fed hike odds at 79% (bearish)",
-              "Falling US crude supply forecast (bullish)",
-              "Subdued monthly inflation trend (bullish)"
+              "Strait of Hormuz transit disruption (Bullish)",
+              "Hawkish Fed rate hike outlook (Bearish)",
+              "Declining US crude inventories (Bullish)"
             ]
           }
         ]

@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2026-12-17T19:30:00Z",
     "result_value": null,
-    "updated_at": "2026-12-17T02:10:05.713372+00:00"
+    "updated_at": "2026-12-17T02:23:10.034816+00:00"
   },
   "snapshots": [
     {
@@ -351,14 +351,14 @@
     {
       "id": 557,
       "date_str": "2026-12-17",
-      "ts": 1797473372,
+      "ts": 1797474156,
       "source": "kalshi",
       "topic": "WTI Oil",
       "event_ticker": "KALSHI-WTI-DAILY",
-      "implied_value": 78.6875,
-      "actual_value": 79.19,
-      "volume": 3770.82,
-      "avg_spread": 0.0104,
+      "implied_value": 78.8375,
+      "actual_value": 79.22,
+      "volume": 3773.82,
+      "avg_spread": 0.0107,
       "low_liquidity": 1,
       "raw_prob_sum": 1.0
     }
@@ -405,6 +405,90 @@
       "prev_raw_value": 425.215,
       "prev_date_str": "2026-12-10",
       "delta_7d": -3.08
+    },
+    {
+      "id": 319,
+      "topic": "WTI Oil",
+      "signal_key": "hormuz_norm",
+      "date_str": "2026-12-17",
+      "label": "Strait of Hormuz Normal \u00b7 Before Jan 1, 2027",
+      "reading_text": "0% chance",
+      "impact_text": "Persistent transit risk supports oil",
+      "impact_direction": "up",
+      "raw_value": 0.0,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
+    },
+    {
+      "id": 320,
+      "topic": "WTI Oil",
+      "signal_key": "recession_2027",
+      "date_str": "2026-12-17",
+      "label": "US Recession Odds \u00b7 2027",
+      "reading_text": "28% chance",
+      "impact_text": "Moderate recession risk",
+      "impact_direction": "neutral",
+      "raw_value": 28.0,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
+    },
+    {
+      "id": 323,
+      "topic": "WTI Oil",
+      "signal_key": "rate_cut_count",
+      "date_str": "2026-12-17",
+      "label": "Expected Fed Cuts \u00b7 Kalshi",
+      "reading_text": "0.1 cuts priced",
+      "impact_text": "Tighter policy cools demand",
+      "impact_direction": "down",
+      "raw_value": 0.13,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
+    },
+    {
+      "id": 324,
+      "topic": "WTI Oil",
+      "signal_key": "us_gdp",
+      "date_str": "2026-12-17",
+      "label": "US Real GDP \u00b7 Jan 2027",
+      "reading_text": "2.0% implied",
+      "impact_text": "Steady growth outlook",
+      "impact_direction": "neutral",
+      "raw_value": 2.0,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
+    },
+    {
+      "id": 326,
+      "topic": "WTI Oil",
+      "signal_key": "us_payrolls",
+      "date_str": "2026-12-17",
+      "label": "US Payrolls \u00b7 Jan 2027",
+      "reading_text": "+78k jobs implied",
+      "impact_text": "Balanced labor market",
+      "impact_direction": "neutral",
+      "raw_value": 78.5,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
+    },
+    {
+      "id": 328,
+      "topic": "WTI Oil",
+      "signal_key": "opec_exit",
+      "date_str": "2026-12-17",
+      "label": "OPEC Exit Risk \u00b7 Before Jan 1, 2027",
+      "reading_text": "6% chance",
+      "impact_text": "OPEC cohesion intact",
+      "impact_direction": "neutral",
+      "raw_value": 6.0,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
     }
   ],
   "weekly_insight": {
@@ -421,20 +505,20 @@
     "date_str": "2026-12-17",
     "horizon": "7d",
     "bias": "neutral",
-    "confidence": 55,
-    "summary_text": "Tightening commercial crude inventories and cooling inflation offset aggressive Fed rate-hike expectations, likely keeping WTI range-bound near $79 over the next seven days.",
-    "invalidation_text": "A severe Persian Gulf shipping disruption or an unexpected dovish Fed repricing would shift bias decisively bullish.",
-    "baseline_spot": 79.17,
+    "confidence": 60,
+    "summary_text": "Severe transit disruptions in the Strait of Hormuz support crude supply premiums, but aggressive Fed rate hike expectations cap demand upside, keeping WTI rangebound over the next week.",
+    "invalidation_text": "A rapid de-escalation in Middle East shipping disruptions would break support and flip the outlook bearish.",
+    "baseline_spot": 79.19,
     "target_date_str": "2026-12-24",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-17T02:15:19.401263+00:00",
+    "created_at": "2026-12-17T02:24:40.977721+00:00",
     "key_drivers": [
-      "Jan 2027 Fed hike odds at 79% (bearish)",
-      "Falling US crude supply forecast (bullish)",
-      "Subdued monthly inflation trend (bullish)"
+      "Strait of Hormuz transit disruption (Bullish)",
+      "Hawkish Fed rate hike outlook (Bearish)",
+      "Declining US crude inventories (Bullish)"
     ]
   }
 }

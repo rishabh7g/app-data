@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2027-01-01T05:00:00Z",
     "result_value": null,
-    "updated_at": "2026-12-17T02:09:33.350121+00:00"
+    "updated_at": "2026-12-17T02:22:37.314214+00:00"
   },
   "snapshots": [
     {
@@ -449,16 +449,16 @@
     {
       "id": 556,
       "date_str": "2026-12-17",
-      "ts": 1797473372,
+      "ts": 1797474156,
       "source": "kalshi",
       "topic": "ETH",
       "event_ticker": "KXETHY-27JAN0100",
-      "implied_value": 1381.6706,
-      "actual_value": 1389.86,
-      "volume": 13234640.87,
-      "avg_spread": 0.0046,
+      "implied_value": 1383.8205,
+      "actual_value": 1388.98,
+      "volume": 13234664.96,
+      "avg_spread": 0.0044,
       "low_liquidity": 0,
-      "raw_prob_sum": 0.9925
+      "raw_prob_sum": 0.9915
     }
   ],
   "signals": [
@@ -468,13 +468,13 @@
       "signal_key": "btc_outlook",
       "date_str": "2026-12-17",
       "label": "Bitcoin Outlook \u00b7 Year-End",
-      "reading_text": "$45,080 (+0.5% vs. today)",
+      "reading_text": "$44,994 (flat vs. today)",
       "impact_text": "Neutral for ETH",
       "impact_direction": "neutral",
-      "raw_value": 45079.7419,
+      "raw_value": 44993.7042,
       "prev_raw_value": 50864.6661,
       "prev_date_str": "2026-12-10",
-      "delta_7d": -5784.9242
+      "delta_7d": -5870.9619
     },
     {
       "id": 281,
@@ -503,15 +503,71 @@
       "prev_raw_value": -0.1575,
       "prev_date_str": "2026-12-10",
       "delta_7d": 0.0525
+    },
+    {
+      "id": 321,
+      "topic": "ETH",
+      "signal_key": "recession_2027",
+      "date_str": "2026-12-17",
+      "label": "US Recession Odds \u00b7 2027",
+      "reading_text": "28% chance",
+      "impact_text": "Moderate macro risk",
+      "impact_direction": "neutral",
+      "raw_value": 28.0,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
+    },
+    {
+      "id": 322,
+      "topic": "ETH",
+      "signal_key": "rate_cut_count",
+      "date_str": "2026-12-17",
+      "label": "Expected Fed Cuts \u00b7 Kalshi",
+      "reading_text": "0.1 cuts priced",
+      "impact_text": "Fewer cuts tighten liquidity",
+      "impact_direction": "down",
+      "raw_value": 0.13,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
+    },
+    {
+      "id": 325,
+      "topic": "ETH",
+      "signal_key": "us_gdp",
+      "date_str": "2026-12-17",
+      "label": "US Real GDP \u00b7 Jan 2027",
+      "reading_text": "2.0% implied",
+      "impact_text": "Steady growth outlook",
+      "impact_direction": "neutral",
+      "raw_value": 2.0,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
+    },
+    {
+      "id": 327,
+      "topic": "ETH",
+      "signal_key": "us_payrolls",
+      "date_str": "2026-12-17",
+      "label": "US Payrolls \u00b7 Jan 2027",
+      "reading_text": "+78k jobs implied",
+      "impact_text": "Balanced labor market",
+      "impact_direction": "neutral",
+      "raw_value": 78.5,
+      "prev_raw_value": null,
+      "prev_date_str": null,
+      "delta_7d": null
     }
   ],
   "weekly_insight": {
-    "id": 14,
+    "id": 15,
     "event_ticker": "KXETHY-27JAN0100",
-    "week_str": "2026-12-15",
-    "catalyst_text": "Prediction markets remained slightly above actual Ethereum prices all week, with both dipping recently as expectations of higher interest rates created fresh market pressure.",
-    "distribution_text": "Most traders expect Ethereum to finish the year between $1,250 and $1,500, with a smaller group betting it could climb toward $1,750.",
-    "created_at": "2026-12-15T00:21:22.618248+00:00"
+    "week_str": "2026-12-17",
+    "catalyst_text": "Ethereum prices dropped mid-week alongside market forecasts as expectations of higher interest rates weighed on crypto, pulling predictions and actual prices closely into alignment.",
+    "distribution_text": "Over half of traders expect Ethereum to finish the year between $1,250 and $1,500, with most remaining bets leaning toward even lower levels.",
+    "created_at": "2026-12-17T02:24:30.837104+00:00"
   },
   "ai_forecast": {
     "id": 2,
@@ -520,19 +576,19 @@
     "horizon": "7d",
     "bias": "bearish",
     "confidence": 68,
-    "summary_text": "Persistent Fed rate hike expectations and sharply deteriorating Bitcoin sentiment create strong macro headwinds for Ethereum. While cooling monthly inflation offers mild fundamental support, tight liquidity and broad crypto liquidations will likely pressure ETH downward over the next week.",
-    "invalidation_text": "A rapid decline in January Fed rate hike probabilities below 50% accompanied by sustained institutional crypto inflows.",
-    "baseline_spot": 1389.28,
+    "summary_text": "Heavy Fed rate hike odds and minimal liquidity easing create significant macro headwinds for ETH over the next week, outweighing mild relief from cooling inflation.",
+    "invalidation_text": "A sharp dovish pivot in Fed rate expectations or renewed Bitcoin upward momentum would invalidate this bearish outlook.",
+    "baseline_spot": 1389.84,
     "target_date_str": "2026-12-24",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-17T02:15:28.644853+00:00",
+    "created_at": "2026-12-17T02:24:48.431405+00:00",
     "key_drivers": [
-      "Fed Jan 2027 rate hike expectations (79%) (down)",
-      "Bitcoin year-end target slump (-$5,785 7d change) (down)",
-      "US Jan 2027 deflation projection (-0.10%) (up)"
+      "79% Fed rate hike probability (bearish)",
+      "Negligible rate cuts priced (bearish)",
+      "Cooling monthly inflation prints (bullish)"
     ]
   }
 }
