@@ -288,6 +288,21 @@
         ]
       }
     },
+    "Fed Hold (Jan)": {
+      "signals": [],
+      "summary_counts": {
+        "bullish": 0,
+        "bearish": 0,
+        "neutral": 0
+      },
+      "ai_forecast": null,
+      "ai_track_record": {
+        "graded_count": 0,
+        "correct_count": 0,
+        "hit_rate_pct": null,
+        "history": []
+      }
+    },
     "WTI Oil": {
       "signals": [
         {

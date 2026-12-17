@@ -34,8 +34,10 @@
       "series_ticker": "KXWTI",
       "title": "WTI Crude Oil ($/bbl)",
       "topic": "WTI Oil",
+      "market_type": "price_buckets",
       "status": "active",
       "close_time": "2026-12-17T19:30:00Z",
+      "result_value": null,
       "snapshots_count": 25,
       "latest_date": "2026-12-17",
       "latest_implied": 77.565,
@@ -45,6 +47,7 @@
       "mae": 0.17,
       "mape": 0.22,
       "brier_score": null,
+      "latest_brier": null,
       "checkpoints": {
         "30d": null,
         "7d": {
@@ -52,14 +55,16 @@
           "implied_value": 82.195,
           "actual_value": 82.27,
           "diff": -0.08,
-          "pct_diff": -0.1
+          "pct_diff": -0.1,
+          "brier": null
         },
         "1d": {
           "date": "2026-12-16",
           "implied_value": 75.5125,
           "actual_value": 75.9,
           "diff": -0.39,
-          "pct_diff": -0.51
+          "pct_diff": -0.51,
+          "brier": null
         }
       }
     },
@@ -68,8 +73,10 @@
       "series_ticker": "KXAUDUSDAW*KXUSDINRAD",
       "title": "AUD to INR Exchange Rate (AUD/USD \u00d7 USD/INR)",
       "topic": "AUD/INR",
+      "market_type": "price_buckets",
       "status": "active",
       "close_time": "2026-12-18T22:00:00Z",
+      "result_value": null,
       "snapshots_count": 1,
       "latest_date": "2026-12-17",
       "latest_implied": 59.0788,
@@ -79,6 +86,7 @@
       "mae": 0.13,
       "mape": 0.22,
       "brier_score": null,
+      "latest_brier": null,
       "checkpoints": {
         "30d": null,
         "7d": null,
@@ -87,7 +95,8 @@
           "implied_value": 59.0788,
           "actual_value": 58.949,
           "diff": 0.13,
-          "pct_diff": 0.22
+          "pct_diff": 0.22,
+          "brier": null
         }
       }
     },
@@ -96,8 +105,10 @@
       "series_ticker": "KXETHY",
       "title": "ETH price on Jan 1, 2027?",
       "topic": "ETH",
+      "market_type": "price_buckets",
       "status": "active",
       "close_time": "2027-01-01T05:00:00Z",
+      "result_value": null,
       "snapshots_count": 32,
       "latest_date": "2026-12-17",
       "latest_implied": 1415.4953,
@@ -107,13 +118,15 @@
       "mae": 75.19,
       "mape": 4.65,
       "brier_score": null,
+      "latest_brier": null,
       "checkpoints": {
         "30d": {
           "date": "2026-12-02",
           "implied_value": 1726.2917,
           "actual_value": 1661.8703326442437,
           "diff": 64.42,
-          "pct_diff": 3.88
+          "pct_diff": 3.88,
+          "brier": null
         },
         "7d": null,
         "1d": null
