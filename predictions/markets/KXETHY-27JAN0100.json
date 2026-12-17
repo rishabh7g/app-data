@@ -471,7 +471,10 @@
       "reading_text": "$45,080 (+0.5% vs. today)",
       "impact_text": "Neutral for ETH",
       "impact_direction": "neutral",
-      "raw_value": 45079.7419
+      "raw_value": 45079.7419,
+      "prev_raw_value": 50864.6661,
+      "prev_date_str": "2026-12-10",
+      "delta_7d": -5784.9242
     },
     {
       "id": 281,
@@ -482,7 +485,10 @@
       "reading_text": "79% hike \u00b7 20% hold",
       "impact_text": "Headwind for ETH",
       "impact_direction": "down",
-      "raw_value": 1.0
+      "raw_value": 1.0,
+      "prev_raw_value": 1.0,
+      "prev_date_str": "2026-12-10",
+      "delta_7d": 0.0
     },
     {
       "id": 285,
@@ -493,7 +499,10 @@
       "reading_text": "-0.10% monthly rise",
       "impact_text": "Cooling prices help ETH",
       "impact_direction": "up",
-      "raw_value": -0.105
+      "raw_value": -0.105,
+      "prev_raw_value": -0.1575,
+      "prev_date_str": "2026-12-10",
+      "delta_7d": 0.0525
     }
   ],
   "weekly_insight": {
@@ -503,5 +512,27 @@
     "catalyst_text": "Prediction markets remained slightly above actual Ethereum prices all week, with both dipping recently as expectations of higher interest rates created fresh market pressure.",
     "distribution_text": "Most traders expect Ethereum to finish the year between $1,250 and $1,500, with a smaller group betting it could climb toward $1,750.",
     "created_at": "2026-12-15T00:21:22.618248+00:00"
+  },
+  "ai_forecast": {
+    "id": 2,
+    "topic": "ETH",
+    "date_str": "2026-12-17",
+    "horizon": "7d",
+    "bias": "bearish",
+    "confidence": 68,
+    "summary_text": "Persistent Fed rate hike expectations and sharply deteriorating Bitcoin sentiment create strong macro headwinds for Ethereum. While cooling monthly inflation offers mild fundamental support, tight liquidity and broad crypto liquidations will likely pressure ETH downward over the next week.",
+    "invalidation_text": "A rapid decline in January Fed rate hike probabilities below 50% accompanied by sustained institutional crypto inflows.",
+    "baseline_spot": 1389.28,
+    "target_date_str": "2026-12-24",
+    "graded_at": null,
+    "outcome_spot": null,
+    "outcome_pct_change": null,
+    "outcome_correct": null,
+    "created_at": "2026-12-17T02:15:28.644853+00:00",
+    "key_drivers": [
+      "Fed Jan 2027 rate hike expectations (79%) (down)",
+      "Bitcoin year-end target slump (-$5,785 7d change) (down)",
+      "US Jan 2027 deflation projection (-0.10%) (up)"
+    ]
   }
 }

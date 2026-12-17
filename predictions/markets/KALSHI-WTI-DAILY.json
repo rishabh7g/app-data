@@ -373,7 +373,10 @@
       "reading_text": "79% hike \u00b7 20% hold",
       "impact_text": "High rates cool oil demand",
       "impact_direction": "down",
-      "raw_value": 1.0
+      "raw_value": 1.0,
+      "prev_raw_value": 1.0,
+      "prev_date_str": "2026-12-10",
+      "delta_7d": 0.0
     },
     {
       "id": 288,
@@ -384,7 +387,10 @@
       "reading_text": "-0.10% monthly rise",
       "impact_text": "Eases Fed hike pressure",
       "impact_direction": "up",
-      "raw_value": -0.105
+      "raw_value": -0.105,
+      "prev_raw_value": -0.1575,
+      "prev_date_str": "2026-12-10",
+      "delta_7d": 0.0525
     },
     {
       "id": 290,
@@ -395,7 +401,10 @@
       "reading_text": "422.1M barrels",
       "impact_text": "Inventory levels drive crude",
       "impact_direction": "neutral",
-      "raw_value": 422.135
+      "raw_value": 422.135,
+      "prev_raw_value": 425.215,
+      "prev_date_str": "2026-12-10",
+      "delta_7d": -3.08
     }
   ],
   "weekly_insight": {
@@ -405,5 +414,27 @@
     "catalyst_text": "Kalshi predictions and actual oil prices closely aligned all week, both tumbling toward the weekend as expectations of higher interest rates threatened to weaken global fuel demand.",
     "distribution_text": "Traders shifted their expectations downward over the course of the week, with most pricing now clustering around the 77-dollar mark following the sharp late-week drop.",
     "created_at": "2026-12-13T00:21:16.027497+00:00"
+  },
+  "ai_forecast": {
+    "id": 1,
+    "topic": "WTI Oil",
+    "date_str": "2026-12-17",
+    "horizon": "7d",
+    "bias": "neutral",
+    "confidence": 55,
+    "summary_text": "Tightening commercial crude inventories and cooling inflation offset aggressive Fed rate-hike expectations, likely keeping WTI range-bound near $79 over the next seven days.",
+    "invalidation_text": "A severe Persian Gulf shipping disruption or an unexpected dovish Fed repricing would shift bias decisively bullish.",
+    "baseline_spot": 79.17,
+    "target_date_str": "2026-12-24",
+    "graded_at": null,
+    "outcome_spot": null,
+    "outcome_pct_change": null,
+    "outcome_correct": null,
+    "created_at": "2026-12-17T02:15:19.401263+00:00",
+    "key_drivers": [
+      "Jan 2027 Fed hike odds at 79% (bearish)",
+      "Falling US crude supply forecast (bullish)",
+      "Subdued monthly inflation trend (bullish)"
+    ]
   }
 }

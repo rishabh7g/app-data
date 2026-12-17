@@ -1,0 +1,280 @@
+{
+  "topics": {
+    "AUD/INR": {
+      "signals": [
+        {
+          "id": 282,
+          "topic": "AUD/INR",
+          "signal_key": "fed_decision",
+          "date_str": "2026-12-17",
+          "label": "Fed Rate Outlook \u00b7 Jan 2027",
+          "reading_text": "79% hike \u00b7 20% hold",
+          "impact_text": "Pressures AUD/INR",
+          "impact_direction": "down",
+          "raw_value": 1.0,
+          "prev_raw_value": 1.0,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": 0.0
+        },
+        {
+          "id": 286,
+          "topic": "AUD/INR",
+          "signal_key": "us_inflation",
+          "date_str": "2026-12-17",
+          "label": "US Inflation \u00b7 Jan 2027",
+          "reading_text": "-0.10% monthly rise",
+          "impact_text": "Eases Fed hike pressure",
+          "impact_direction": "up",
+          "raw_value": -0.105,
+          "prev_raw_value": -0.1575,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": 0.0525
+        },
+        {
+          "id": 289,
+          "topic": "AUD/INR",
+          "signal_key": "crude_oil",
+          "date_str": "2026-12-17",
+          "label": "US Crude Supply \u00b7 23 Dec",
+          "reading_text": "422.1M barrels",
+          "impact_text": "Higher oil can weaken INR",
+          "impact_direction": "neutral",
+          "raw_value": 422.135,
+          "prev_raw_value": 425.215,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": -3.08
+        },
+        {
+          "id": 292,
+          "topic": "AUD/INR",
+          "signal_key": "oil_outlook",
+          "date_str": "2026-12-17",
+          "label": "WTI Crude Oil \u00b7 Kalshi",
+          "reading_text": "$78.69/bbl (\u20b97,247/bbl)",
+          "impact_text": "Steady oil \u00b7 neutral for INR",
+          "impact_direction": "neutral",
+          "raw_value": 78.6875,
+          "prev_raw_value": 82.19,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": -3.5025
+        }
+      ],
+      "summary_counts": {
+        "bullish": 1,
+        "bearish": 1,
+        "neutral": 2
+      },
+      "ai_forecast": null,
+      "ai_track_record": {
+        "graded_count": 0,
+        "correct_count": 0,
+        "hit_rate_pct": null,
+        "history": []
+      }
+    },
+    "ETH": {
+      "signals": [
+        {
+          "id": 280,
+          "topic": "ETH",
+          "signal_key": "btc_outlook",
+          "date_str": "2026-12-17",
+          "label": "Bitcoin Outlook \u00b7 Year-End",
+          "reading_text": "$45,080 (+0.5% vs. today)",
+          "impact_text": "Neutral for ETH",
+          "impact_direction": "neutral",
+          "raw_value": 45079.7419,
+          "prev_raw_value": 50864.6661,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": -5784.9242
+        },
+        {
+          "id": 281,
+          "topic": "ETH",
+          "signal_key": "fed_decision",
+          "date_str": "2026-12-17",
+          "label": "Fed Rate Outlook \u00b7 Jan 2027",
+          "reading_text": "79% hike \u00b7 20% hold",
+          "impact_text": "Headwind for ETH",
+          "impact_direction": "down",
+          "raw_value": 1.0,
+          "prev_raw_value": 1.0,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": 0.0
+        },
+        {
+          "id": 285,
+          "topic": "ETH",
+          "signal_key": "us_inflation",
+          "date_str": "2026-12-17",
+          "label": "US Inflation \u00b7 Jan 2027",
+          "reading_text": "-0.10% monthly rise",
+          "impact_text": "Cooling prices help ETH",
+          "impact_direction": "up",
+          "raw_value": -0.105,
+          "prev_raw_value": -0.1575,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": 0.0525
+        }
+      ],
+      "summary_counts": {
+        "bullish": 1,
+        "bearish": 1,
+        "neutral": 1
+      },
+      "ai_forecast": {
+        "id": 2,
+        "topic": "ETH",
+        "date_str": "2026-12-17",
+        "horizon": "7d",
+        "bias": "bearish",
+        "confidence": 68,
+        "summary_text": "Persistent Fed rate hike expectations and sharply deteriorating Bitcoin sentiment create strong macro headwinds for Ethereum. While cooling monthly inflation offers mild fundamental support, tight liquidity and broad crypto liquidations will likely pressure ETH downward over the next week.",
+        "invalidation_text": "A rapid decline in January Fed rate hike probabilities below 50% accompanied by sustained institutional crypto inflows.",
+        "baseline_spot": 1389.28,
+        "target_date_str": "2026-12-24",
+        "graded_at": null,
+        "outcome_spot": null,
+        "outcome_pct_change": null,
+        "outcome_correct": null,
+        "created_at": "2026-12-17T02:15:28.644853+00:00",
+        "key_drivers": [
+          "Fed Jan 2027 rate hike expectations (79%) (down)",
+          "Bitcoin year-end target slump (-$5,785 7d change) (down)",
+          "US Jan 2027 deflation projection (-0.10%) (up)"
+        ]
+      },
+      "ai_track_record": {
+        "graded_count": 0,
+        "correct_count": 0,
+        "hit_rate_pct": null,
+        "history": [
+          {
+            "id": 2,
+            "topic": "ETH",
+            "date_str": "2026-12-17",
+            "horizon": "7d",
+            "bias": "bearish",
+            "confidence": 68,
+            "summary_text": "Persistent Fed rate hike expectations and sharply deteriorating Bitcoin sentiment create strong macro headwinds for Ethereum. While cooling monthly inflation offers mild fundamental support, tight liquidity and broad crypto liquidations will likely pressure ETH downward over the next week.",
+            "invalidation_text": "A rapid decline in January Fed rate hike probabilities below 50% accompanied by sustained institutional crypto inflows.",
+            "baseline_spot": 1389.28,
+            "target_date_str": "2026-12-24",
+            "graded_at": null,
+            "outcome_spot": null,
+            "outcome_pct_change": null,
+            "outcome_correct": null,
+            "created_at": "2026-12-17T02:15:28.644853+00:00",
+            "key_drivers": [
+              "Fed Jan 2027 rate hike expectations (79%) (down)",
+              "Bitcoin year-end target slump (-$5,785 7d change) (down)",
+              "US Jan 2027 deflation projection (-0.10%) (up)"
+            ]
+          }
+        ]
+      }
+    },
+    "WTI Oil": {
+      "signals": [
+        {
+          "id": 284,
+          "topic": "WTI Oil",
+          "signal_key": "fed_decision",
+          "date_str": "2026-12-17",
+          "label": "Fed Rate Outlook \u00b7 Jan 2027",
+          "reading_text": "79% hike \u00b7 20% hold",
+          "impact_text": "High rates cool oil demand",
+          "impact_direction": "down",
+          "raw_value": 1.0,
+          "prev_raw_value": 1.0,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": 0.0
+        },
+        {
+          "id": 288,
+          "topic": "WTI Oil",
+          "signal_key": "us_inflation",
+          "date_str": "2026-12-17",
+          "label": "US Inflation \u00b7 Jan 2027",
+          "reading_text": "-0.10% monthly rise",
+          "impact_text": "Eases Fed hike pressure",
+          "impact_direction": "up",
+          "raw_value": -0.105,
+          "prev_raw_value": -0.1575,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": 0.0525
+        },
+        {
+          "id": 290,
+          "topic": "WTI Oil",
+          "signal_key": "crude_oil",
+          "date_str": "2026-12-17",
+          "label": "US Crude Supply \u00b7 23 Dec",
+          "reading_text": "422.1M barrels",
+          "impact_text": "Inventory levels drive crude",
+          "impact_direction": "neutral",
+          "raw_value": 422.135,
+          "prev_raw_value": 425.215,
+          "prev_date_str": "2026-12-10",
+          "delta_7d": -3.08
+        }
+      ],
+      "summary_counts": {
+        "bullish": 1,
+        "bearish": 1,
+        "neutral": 1
+      },
+      "ai_forecast": {
+        "id": 1,
+        "topic": "WTI Oil",
+        "date_str": "2026-12-17",
+        "horizon": "7d",
+        "bias": "neutral",
+        "confidence": 55,
+        "summary_text": "Tightening commercial crude inventories and cooling inflation offset aggressive Fed rate-hike expectations, likely keeping WTI range-bound near $79 over the next seven days.",
+        "invalidation_text": "A severe Persian Gulf shipping disruption or an unexpected dovish Fed repricing would shift bias decisively bullish.",
+        "baseline_spot": 79.17,
+        "target_date_str": "2026-12-24",
+        "graded_at": null,
+        "outcome_spot": null,
+        "outcome_pct_change": null,
+        "outcome_correct": null,
+        "created_at": "2026-12-17T02:15:19.401263+00:00",
+        "key_drivers": [
+          "Jan 2027 Fed hike odds at 79% (bearish)",
+          "Falling US crude supply forecast (bullish)",
+          "Subdued monthly inflation trend (bullish)"
+        ]
+      },
+      "ai_track_record": {
+        "graded_count": 0,
+        "correct_count": 0,
+        "hit_rate_pct": null,
+        "history": [
+          {
+            "id": 1,
+            "topic": "WTI Oil",
+            "date_str": "2026-12-17",
+            "horizon": "7d",
+            "bias": "neutral",
+            "confidence": 55,
+            "summary_text": "Tightening commercial crude inventories and cooling inflation offset aggressive Fed rate-hike expectations, likely keeping WTI range-bound near $79 over the next seven days.",
+            "invalidation_text": "A severe Persian Gulf shipping disruption or an unexpected dovish Fed repricing would shift bias decisively bullish.",
+            "baseline_spot": 79.17,
+            "target_date_str": "2026-12-24",
+            "graded_at": null,
+            "outcome_spot": null,
+            "outcome_pct_change": null,
+            "outcome_correct": null,
+            "created_at": "2026-12-17T02:15:19.401263+00:00",
+            "key_drivers": [
+              "Jan 2027 Fed hike odds at 79% (bearish)",
+              "Falling US crude supply forecast (bullish)",
+              "Subdued monthly inflation trend (bullish)"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
