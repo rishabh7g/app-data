@@ -1,12 +1,21 @@
 {
   "aggregates": [
     {
+      "topic": "AUD/INR",
+      "source": "kalshi",
+      "markets_tracked": 1,
+      "total_snapshots": 1,
+      "avg_mae": 0.13,
+      "avg_mape": 0.22,
+      "avg_brier": null
+    },
+    {
       "topic": "ETH",
       "source": "kalshi",
       "markets_tracked": 1,
       "total_snapshots": 32,
-      "avg_mae": 74.91,
-      "avg_mape": 4.63,
+      "avg_mae": 75.19,
+      "avg_mape": 4.65,
       "avg_brier": null
     },
     {
@@ -14,8 +23,8 @@
       "source": "kalshi",
       "markets_tracked": 1,
       "total_snapshots": 25,
-      "avg_mae": 0.11,
-      "avg_mape": 0.14,
+      "avg_mae": 0.17,
+      "avg_mape": 0.22,
       "avg_brier": null
     }
   ],
@@ -29,12 +38,12 @@
       "close_time": "2026-12-17T19:30:00Z",
       "snapshots_count": 25,
       "latest_date": "2026-12-17",
-      "latest_implied": 78.8375,
-      "latest_actual": 79.22,
-      "latest_diff": -0.38,
-      "latest_pct_diff": -0.48,
-      "mae": 0.11,
-      "mape": 0.14,
+      "latest_implied": 77.565,
+      "latest_actual": 79.52,
+      "latest_diff": -1.95,
+      "latest_pct_diff": -2.45,
+      "mae": 0.17,
+      "mape": 0.22,
       "brier_score": null,
       "checkpoints": {
         "30d": null,
@@ -55,6 +64,34 @@
       }
     },
     {
+      "event_ticker": "KALSHI-AUDINR-DAILY",
+      "series_ticker": "KXAUDUSDAW*KXUSDINRAD",
+      "title": "AUD to INR Exchange Rate (AUD/USD \u00d7 USD/INR)",
+      "topic": "AUD/INR",
+      "status": "active",
+      "close_time": "2026-12-18T22:00:00Z",
+      "snapshots_count": 1,
+      "latest_date": "2026-12-17",
+      "latest_implied": 59.0788,
+      "latest_actual": 58.949,
+      "latest_diff": 0.13,
+      "latest_pct_diff": 0.22,
+      "mae": 0.13,
+      "mape": 0.22,
+      "brier_score": null,
+      "checkpoints": {
+        "30d": null,
+        "7d": null,
+        "1d": {
+          "date": "2026-12-17",
+          "implied_value": 59.0788,
+          "actual_value": 58.949,
+          "diff": 0.13,
+          "pct_diff": 0.22
+        }
+      }
+    },
+    {
       "event_ticker": "KXETHY-27JAN0100",
       "series_ticker": "KXETHY",
       "title": "ETH price on Jan 1, 2027?",
@@ -63,12 +100,12 @@
       "close_time": "2027-01-01T05:00:00Z",
       "snapshots_count": 32,
       "latest_date": "2026-12-17",
-      "latest_implied": 1383.8205,
-      "latest_actual": 1388.98,
-      "latest_diff": -5.16,
-      "latest_pct_diff": -0.37,
-      "mae": 74.91,
-      "mape": 4.63,
+      "latest_implied": 1415.4953,
+      "latest_actual": 1401.27,
+      "latest_diff": 14.23,
+      "latest_pct_diff": 1.02,
+      "mae": 75.19,
+      "mape": 4.65,
       "brier_score": null,
       "checkpoints": {
         "30d": {

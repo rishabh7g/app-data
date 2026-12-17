@@ -8,13 +8,13 @@
           "signal_key": "fed_decision",
           "date_str": "2026-12-17",
           "label": "Fed Rate Outlook \u00b7 Jan 2027",
-          "reading_text": "79% hike \u00b7 20% hold",
+          "reading_text": "80% hike \u00b7 18% hold",
           "impact_text": "Pressures AUD/INR",
           "impact_direction": "down",
-          "raw_value": 1.0,
+          "raw_value": 2.0,
           "prev_raw_value": 1.0,
           "prev_date_str": "2026-12-10",
-          "delta_7d": 0.0
+          "delta_7d": 1.0
         },
         {
           "id": 286,
@@ -22,13 +22,13 @@
           "signal_key": "us_inflation",
           "date_str": "2026-12-17",
           "label": "US Inflation \u00b7 Jan 2027",
-          "reading_text": "-0.10% monthly rise",
+          "reading_text": "-0.11% monthly rise",
           "impact_text": "Eases Fed hike pressure",
           "impact_direction": "up",
-          "raw_value": -0.105,
+          "raw_value": -0.1065,
           "prev_raw_value": -0.1575,
           "prev_date_str": "2026-12-10",
-          "delta_7d": 0.0525
+          "delta_7d": 0.051
         },
         {
           "id": 289,
@@ -39,10 +39,10 @@
           "reading_text": "422.1M barrels",
           "impact_text": "Higher oil can weaken INR",
           "impact_direction": "neutral",
-          "raw_value": 422.135,
+          "raw_value": 422.065,
           "prev_raw_value": 425.215,
           "prev_date_str": "2026-12-10",
-          "delta_7d": -3.08
+          "delta_7d": -3.15
         },
         {
           "id": 292,
@@ -50,19 +50,19 @@
           "signal_key": "oil_outlook",
           "date_str": "2026-12-17",
           "label": "WTI Crude Oil \u00b7 Kalshi",
-          "reading_text": "$78.85/bbl (\u20b97,262/bbl)",
-          "impact_text": "Steady oil \u00b7 neutral for INR",
-          "impact_direction": "neutral",
-          "raw_value": 78.8475,
+          "reading_text": "$77.56/bbl (\u20b97,144/bbl)",
+          "impact_text": "Lower oil eases INR pressure",
+          "impact_direction": "down",
+          "raw_value": 77.565,
           "prev_raw_value": 82.19,
           "prev_date_str": "2026-12-10",
-          "delta_7d": -3.3425
+          "delta_7d": -4.625
         }
       ],
       "summary_counts": {
         "bullish": 1,
-        "bearish": 1,
-        "neutral": 2
+        "bearish": 2,
+        "neutral": 1
       },
       "ai_forecast": null,
       "ai_track_record": {
@@ -80,13 +80,13 @@
           "signal_key": "btc_outlook",
           "date_str": "2026-12-17",
           "label": "Bitcoin Outlook \u00b7 Year-End",
-          "reading_text": "$44,994 (flat vs. today)",
+          "reading_text": "$45,289 (+1.0% vs. today)",
           "impact_text": "Neutral for ETH",
           "impact_direction": "neutral",
-          "raw_value": 44993.7042,
+          "raw_value": 45289.077,
           "prev_raw_value": 50864.6661,
           "prev_date_str": "2026-12-10",
-          "delta_7d": -5870.9619
+          "delta_7d": -5575.5891
         },
         {
           "id": 281,
@@ -94,13 +94,13 @@
           "signal_key": "fed_decision",
           "date_str": "2026-12-17",
           "label": "Fed Rate Outlook \u00b7 Jan 2027",
-          "reading_text": "79% hike \u00b7 20% hold",
+          "reading_text": "80% hike \u00b7 18% hold",
           "impact_text": "Headwind for ETH",
           "impact_direction": "down",
-          "raw_value": 1.0,
+          "raw_value": 2.0,
           "prev_raw_value": 1.0,
           "prev_date_str": "2026-12-10",
-          "delta_7d": 0.0
+          "delta_7d": 1.0
         },
         {
           "id": 285,
@@ -108,13 +108,13 @@
           "signal_key": "us_inflation",
           "date_str": "2026-12-17",
           "label": "US Inflation \u00b7 Jan 2027",
-          "reading_text": "-0.10% monthly rise",
+          "reading_text": "-0.11% monthly rise",
           "impact_text": "Cooling prices help ETH",
           "impact_direction": "up",
-          "raw_value": -0.105,
+          "raw_value": -0.1065,
           "prev_raw_value": -0.1575,
           "prev_date_str": "2026-12-10",
-          "delta_7d": 0.0525
+          "delta_7d": 0.051
         },
         {
           "id": 321,
@@ -153,7 +153,7 @@
           "reading_text": "2.0% implied",
           "impact_text": "Steady growth outlook",
           "impact_direction": "neutral",
-          "raw_value": 2.0,
+          "raw_value": 2.02,
           "prev_raw_value": null,
           "prev_date_str": null,
           "delta_7d": null
@@ -167,7 +167,21 @@
           "reading_text": "+78k jobs implied",
           "impact_text": "Balanced labor market",
           "impact_direction": "neutral",
-          "raw_value": 78.5,
+          "raw_value": 78.4,
+          "prev_raw_value": null,
+          "prev_date_str": null,
+          "delta_7d": null
+        },
+        {
+          "id": 352,
+          "topic": "ETH",
+          "signal_key": "sp500_outlook",
+          "date_str": "2026-12-17",
+          "label": "S&P 500 Outlook \u00b7 Kalshi",
+          "reading_text": "7,001 (+0.4% vs. spot)",
+          "impact_text": "Equities neutral for ETH",
+          "impact_direction": "neutral",
+          "raw_value": 7000.76,
           "prev_raw_value": null,
           "prev_date_str": null,
           "delta_7d": null
@@ -176,7 +190,7 @@
       "summary_counts": {
         "bullish": 1,
         "bearish": 2,
-        "neutral": 4
+        "neutral": 5
       },
       "ai_forecast": {
         "id": 2,
@@ -238,13 +252,13 @@
           "signal_key": "fed_decision",
           "date_str": "2026-12-17",
           "label": "Fed Rate Outlook \u00b7 Jan 2027",
-          "reading_text": "79% hike \u00b7 20% hold",
+          "reading_text": "80% hike \u00b7 18% hold",
           "impact_text": "High rates cool oil demand",
           "impact_direction": "down",
-          "raw_value": 1.0,
+          "raw_value": 2.0,
           "prev_raw_value": 1.0,
           "prev_date_str": "2026-12-10",
-          "delta_7d": 0.0
+          "delta_7d": 1.0
         },
         {
           "id": 288,
@@ -252,13 +266,13 @@
           "signal_key": "us_inflation",
           "date_str": "2026-12-17",
           "label": "US Inflation \u00b7 Jan 2027",
-          "reading_text": "-0.10% monthly rise",
+          "reading_text": "-0.11% monthly rise",
           "impact_text": "Eases Fed hike pressure",
           "impact_direction": "up",
-          "raw_value": -0.105,
+          "raw_value": -0.1065,
           "prev_raw_value": -0.1575,
           "prev_date_str": "2026-12-10",
-          "delta_7d": 0.0525
+          "delta_7d": 0.051
         },
         {
           "id": 290,
@@ -269,10 +283,10 @@
           "reading_text": "422.1M barrels",
           "impact_text": "Inventory levels drive crude",
           "impact_direction": "neutral",
-          "raw_value": 422.135,
+          "raw_value": 422.065,
           "prev_raw_value": 425.215,
           "prev_date_str": "2026-12-10",
-          "delta_7d": -3.08
+          "delta_7d": -3.15
         },
         {
           "id": 319,
@@ -325,7 +339,7 @@
           "reading_text": "2.0% implied",
           "impact_text": "Steady growth outlook",
           "impact_direction": "neutral",
-          "raw_value": 2.0,
+          "raw_value": 2.02,
           "prev_raw_value": null,
           "prev_date_str": null,
           "delta_7d": null
@@ -339,7 +353,7 @@
           "reading_text": "+78k jobs implied",
           "impact_text": "Balanced labor market",
           "impact_direction": "neutral",
-          "raw_value": 78.5,
+          "raw_value": 78.4,
           "prev_raw_value": null,
           "prev_date_str": null,
           "delta_7d": null
@@ -350,10 +364,10 @@
           "signal_key": "opec_exit",
           "date_str": "2026-12-17",
           "label": "OPEC Exit Risk \u00b7 Before Jan 1, 2027",
-          "reading_text": "6% chance",
-          "impact_text": "OPEC cohesion intact",
-          "impact_direction": "neutral",
-          "raw_value": 6.0,
+          "reading_text": "25% chance",
+          "impact_text": "Elevated OPEC exit risk threatens quotas",
+          "impact_direction": "down",
+          "raw_value": 25.0,
           "prev_raw_value": null,
           "prev_date_str": null,
           "delta_7d": null
@@ -361,8 +375,8 @@
       ],
       "summary_counts": {
         "bullish": 2,
-        "bearish": 2,
-        "neutral": 5
+        "bearish": 3,
+        "neutral": 4
       },
       "ai_forecast": {
         "id": 1,
