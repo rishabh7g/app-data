@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2027-01-01T05:00:00Z",
     "result_value": null,
-    "updated_at": "2026-12-16T00:20:07.003939+00:00"
+    "updated_at": "2026-12-17T00:05:01.828098+00:00"
   },
   "snapshots": [
     {
@@ -435,51 +435,65 @@
     {
       "id": 523,
       "date_str": "2026-12-16",
-      "ts": 1797380401,
+      "ts": 1797397200,
       "source": "kalshi",
       "topic": "ETH",
       "event_ticker": "KXETHY-27JAN0100",
-      "implied_value": 1406.5269,
-      "actual_value": 1379.0,
-      "volume": 13224604.93,
-      "avg_spread": 0.0022,
+      "implied_value": 1422.9663,
+      "actual_value": 1379.3265767131109,
+      "volume": 8397.97,
+      "avg_spread": 0.0029,
       "low_liquidity": 0,
-      "raw_prob_sum": 0.999
+      "raw_prob_sum": 0.998
+    },
+    {
+      "id": 556,
+      "date_str": "2026-12-17",
+      "ts": 1797465900,
+      "source": "kalshi",
+      "topic": "ETH",
+      "event_ticker": "KXETHY-27JAN0100",
+      "implied_value": 1369.9237,
+      "actual_value": 1360.3,
+      "volume": 13234529.77,
+      "avg_spread": 0.0083,
+      "low_liquidity": 0,
+      "raw_prob_sum": 1.0105
     }
   ],
   "signals": [
     {
-      "id": 270,
+      "id": 280,
       "topic": "ETH",
       "signal_key": "btc_outlook",
-      "date_str": "2026-12-16",
+      "date_str": "2026-12-17",
       "label": "Bitcoin Outlook \u00b7 Year-End",
-      "reading_text": "$44,662 (+1.0% vs. today)",
+      "reading_text": "$44,293 (+0.6% vs. today)",
       "impact_text": "Neutral for ETH",
       "impact_direction": "neutral",
-      "raw_value": 44662.2935
+      "raw_value": 44293.2019
     },
     {
-      "id": 271,
+      "id": 281,
       "topic": "ETH",
       "signal_key": "fed_decision",
-      "date_str": "2026-12-16",
+      "date_str": "2026-12-17",
       "label": "Fed Rate Outlook \u00b7 Jan 2027",
-      "reading_text": "80% hike \u00b7 19% hold",
+      "reading_text": "79% hike \u00b7 20% hold",
       "impact_text": "Headwind for ETH",
       "impact_direction": "down",
       "raw_value": 1.0
     },
     {
-      "id": 274,
+      "id": 285,
       "topic": "ETH",
       "signal_key": "us_inflation",
-      "date_str": "2026-12-16",
+      "date_str": "2026-12-17",
       "label": "US Inflation \u00b7 Jan 2027",
-      "reading_text": "-0.09% monthly rise",
+      "reading_text": "-0.10% monthly rise",
       "impact_text": "Cooling prices help ETH",
       "impact_direction": "up",
-      "raw_value": -0.0925
+      "raw_value": -0.1035
     }
   ],
   "weekly_insight": {
