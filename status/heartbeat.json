@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T21:15:37.022263+00:00",
+  "updated_at": "2026-12-18T00:06:46.168408+00:00",
   "source": "pi-data-hub",
   "services": {
     "predictions": {
       "status": "ok",
-      "last_run_at": "2026-12-17T09:18:04.394006+00:00",
-      "summary": "3 active markets synced"
+      "last_run_at": "2026-12-18T00:06:46.141702+00:00",
+      "summary": "4 active markets synced"
     }
   }
 }
