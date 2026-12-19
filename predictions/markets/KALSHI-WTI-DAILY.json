@@ -7,9 +7,9 @@
     "source": "kalshi",
     "market_type": "price_buckets",
     "status": "active",
-    "close_time": "2026-12-18T23:30:00Z",
+    "close_time": "2026-12-21T23:30:00Z",
     "result_value": null,
-    "updated_at": "2026-12-18T00:05:37.207851+00:00"
+    "updated_at": "2026-12-19T00:05:38.452539+00:00"
   },
   "snapshots": [
     {
@@ -375,56 +375,70 @@
       "avg_spread": 0.0303,
       "low_liquidity": 1,
       "raw_prob_sum": 1.0
+    },
+    {
+      "id": 795,
+      "date_str": "2026-12-19",
+      "ts": 1797638700,
+      "source": "kalshi",
+      "topic": "WTI Oil",
+      "event_ticker": "KALSHI-WTI-DAILY",
+      "implied_value": 80.9325,
+      "actual_value": 81.05,
+      "volume": 1532.28,
+      "avg_spread": 0.0385,
+      "low_liquidity": 1,
+      "raw_prob_sum": 1.0
     }
   ],
   "signals": [
     {
-      "id": 357,
+      "id": 381,
       "topic": "WTI Oil",
       "signal_key": "fed_decision",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "Fed Rate Outlook \u00b7 Jan 2027",
-      "reading_text": "83% hike \u00b7 16% hold",
+      "reading_text": "82% hike \u00b7 16% hold",
       "impact_text": "High rates cool oil demand",
       "impact_direction": "down",
-      "raw_value": 1.0,
+      "raw_value": 2.0,
       "prev_raw_value": 1.0,
-      "prev_date_str": "2026-12-11",
-      "delta_7d": 0.0
+      "prev_date_str": "2026-12-12",
+      "delta_7d": 1.0
     },
     {
-      "id": 361,
+      "id": 385,
       "topic": "WTI Oil",
       "signal_key": "us_inflation",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "US Inflation \u00b7 Jan 2027",
-      "reading_text": "-0.09% monthly rise",
+      "reading_text": "-0.08% monthly rise",
       "impact_text": "Eases Fed hike pressure",
       "impact_direction": "up",
-      "raw_value": -0.094,
-      "prev_raw_value": -0.039,
-      "prev_date_str": "2026-12-11",
-      "delta_7d": -0.055
+      "raw_value": -0.0845,
+      "prev_raw_value": -0.07,
+      "prev_date_str": "2026-12-12",
+      "delta_7d": -0.0145
     },
     {
-      "id": 363,
+      "id": 387,
       "topic": "WTI Oil",
       "signal_key": "crude_oil",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "US Crude Supply \u00b7 23 Dec",
-      "reading_text": "422.2M barrels",
+      "reading_text": "422.0M barrels",
       "impact_text": "Inventory levels drive crude",
       "impact_direction": "neutral",
-      "raw_value": 422.155,
-      "prev_raw_value": 425.225,
-      "prev_date_str": "2026-12-11",
-      "delta_7d": -3.07
+      "raw_value": 422.01,
+      "prev_raw_value": 425.07,
+      "prev_date_str": "2026-12-12",
+      "delta_7d": -3.06
     },
     {
-      "id": 366,
+      "id": 390,
       "topic": "WTI Oil",
       "signal_key": "hormuz_norm",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "Strait of Hormuz Normal \u00b7 Before Jan 1, 2027",
       "reading_text": "0% chance",
       "impact_text": "Persistent transit risk supports oil",
@@ -435,10 +449,10 @@
       "delta_7d": 0.0
     },
     {
-      "id": 367,
+      "id": 391,
       "topic": "WTI Oil",
       "signal_key": "recession_2027",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "US Recession Odds \u00b7 2027",
       "reading_text": "28% chance",
       "impact_text": "Moderate recession risk",
@@ -449,10 +463,10 @@
       "delta_7d": 0.0
     },
     {
-      "id": 370,
+      "id": 394,
       "topic": "WTI Oil",
       "signal_key": "rate_cut_count",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "Expected Fed Cuts \u00b7 Kalshi",
       "reading_text": "0.1 cuts priced",
       "impact_text": "Tighter policy cools demand",
@@ -463,38 +477,38 @@
       "delta_7d": 0.0
     },
     {
-      "id": 371,
+      "id": 395,
       "topic": "WTI Oil",
       "signal_key": "us_gdp",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "US Real GDP \u00b7 Jan 2027",
       "reading_text": "2.0% implied",
       "impact_text": "Steady growth outlook",
       "impact_direction": "neutral",
-      "raw_value": 1.97,
+      "raw_value": 1.98,
       "prev_raw_value": 2.02,
       "prev_date_str": "2026-12-17",
-      "delta_7d": -0.05
+      "delta_7d": -0.04
     },
     {
-      "id": 373,
+      "id": 397,
       "topic": "WTI Oil",
       "signal_key": "us_payrolls",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "US Payrolls \u00b7 Jan 2027",
-      "reading_text": "+74k jobs implied",
+      "reading_text": "+77k jobs implied",
       "impact_text": "Balanced labor market",
       "impact_direction": "neutral",
-      "raw_value": 74.5,
+      "raw_value": 77.2,
       "prev_raw_value": 78.4,
       "prev_date_str": "2026-12-17",
-      "delta_7d": -3.9
+      "delta_7d": -1.2
     },
     {
-      "id": 375,
+      "id": 399,
       "topic": "WTI Oil",
       "signal_key": "opec_exit",
-      "date_str": "2026-12-18",
+      "date_str": "2026-12-19",
       "label": "OPEC Exit Risk \u00b7 Before Jan 1, 2027",
       "reading_text": "6% chance",
       "impact_text": "OPEC cohesion intact",
