@@ -1,6 +1,18 @@
 {
   "markets": [
     {
+      "event_ticker": "KALSHI-WTI-DAILY",
+      "series_ticker": "KXWTI",
+      "title": "WTI Crude Oil ($/bbl)",
+      "topic": "WTI Oil",
+      "source": "kalshi",
+      "market_type": "price_buckets",
+      "status": "active",
+      "close_time": "2026-12-21T23:30:00Z",
+      "result_value": null,
+      "updated_at": "2026-12-21T00:16:54.119621+00:00"
+    },
+    {
       "event_ticker": "KXFEDDECISION-27JAN",
       "series_ticker": "KXFEDDECISION",
       "title": "Will the Federal Reserve Hike rates by 0bps at their January 2027 meeting? (Fed maintains rate)",
@@ -23,18 +35,6 @@
       "close_time": "2027-01-01T05:00:00Z",
       "result_value": null,
       "updated_at": "2026-12-21T00:16:03.240282+00:00"
-    },
-    {
-      "event_ticker": "KALSHI-WTI-DAILY",
-      "series_ticker": "KXWTI",
-      "title": "WTI Crude Oil ($/bbl)",
-      "topic": "WTI Oil",
-      "source": "kalshi",
-      "market_type": "price_buckets",
-      "status": "active",
-      "close_time": "2026-12-21T23:30:00Z",
-      "result_value": null,
-      "updated_at": "2026-12-20T00:05:38.520165+00:00"
     },
     {
       "event_ticker": "KALSHI-AUDINR-DAILY",
