@@ -136,6 +136,39 @@
             ]
           }
         ]
+      },
+      "price_forecasts": {},
+      "latest_check": null,
+      "scorecard": {
+        "1d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        },
+        "7d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        },
+        "30d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        }
+      },
+      "forecast_history": {
+        "1d": [],
+        "7d": [],
+        "30d": []
       }
     },
     "ETH": {
@@ -330,6 +363,39 @@
             ]
           }
         ]
+      },
+      "price_forecasts": {},
+      "latest_check": null,
+      "scorecard": {
+        "1d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        },
+        "7d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        },
+        "30d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        }
+      },
+      "forecast_history": {
+        "1d": [],
+        "7d": [],
+        "30d": []
       }
     },
     "Fed Hold (Jan)": {
@@ -345,6 +411,39 @@
         "correct_count": 0,
         "hit_rate_pct": null,
         "history": []
+      },
+      "price_forecasts": {},
+      "latest_check": null,
+      "scorecard": {
+        "1d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        },
+        "7d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        },
+        "30d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        }
+      },
+      "forecast_history": {
+        "1d": [],
+        "7d": [],
+        "30d": []
       }
     },
     "WTI Oil": {
@@ -553,6 +652,39 @@
             ]
           }
         ]
+      },
+      "price_forecasts": {},
+      "latest_check": null,
+      "scorecard": {
+        "1d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        },
+        "7d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        },
+        "30d": {
+          "graded_count": 0,
+          "mae_pct": null,
+          "naive_mae_pct": null,
+          "skill_score_pct": null,
+          "within_range_pct": null,
+          "direction_hit_pct": null
+        }
+      },
+      "forecast_history": {
+        "1d": [],
+        "7d": [],
+        "30d": []
       }
     }
   }
