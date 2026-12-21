@@ -542,25 +542,25 @@
     "created_at": "2026-12-13T00:21:16.027497+00:00"
   },
   "ai_forecast": {
-    "id": 1,
+    "id": 9,
     "topic": "WTI Oil",
-    "date_str": "2026-12-17",
+    "date_str": "2026-12-21",
     "horizon": "7d",
     "bias": "neutral",
     "confidence": 60,
-    "summary_text": "Severe transit disruptions in the Strait of Hormuz support crude supply premiums, but aggressive Fed rate hike expectations cap demand upside, keeping WTI rangebound over the next week.",
-    "invalidation_text": "A rapid de-escalation in Middle East shipping disruptions would break support and flip the outlook bearish.",
-    "baseline_spot": 79.19,
-    "target_date_str": "2026-12-24",
+    "summary_text": "Persistent Strait of Hormuz transit disruptions and steady OPEC cohesion support crude prices, while aggressive Fed rate hike pricing caps near-term upside below key $82\u2013$83 resistance.",
+    "invalidation_text": "A decisive de-escalation in Middle East shipping lanes or a sustained breakout above $83 would shift bias.",
+    "baseline_spot": 81.14,
+    "target_date_str": "2026-12-28",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-17T02:24:40.977721+00:00",
+    "created_at": "2026-12-21T00:16:26.908689+00:00",
     "key_drivers": [
-      "Strait of Hormuz transit disruption (Bullish)",
-      "Hawkish Fed rate hike outlook (Bearish)",
-      "Declining US crude inventories (Bullish)"
+      "Strait of Hormuz transit disruption (bullish)",
+      "Hawkish Fed rate hike odds (bearish)",
+      "OPEC cohesion intact (bullish)"
     ]
   }
 }

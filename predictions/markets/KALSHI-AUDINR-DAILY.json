@@ -101,25 +101,25 @@
   ],
   "weekly_insight": null,
   "ai_forecast": {
-    "id": 7,
+    "id": 10,
     "topic": "AUD/INR",
-    "date_str": "2026-12-17",
+    "date_str": "2026-12-21",
     "horizon": "7d",
-    "bias": "bearish",
-    "confidence": 68,
-    "summary_text": "Plunging crude oil prices ease India's import burden to strengthen the rupee, while dominant expectations of Fed tightening keep the Australian dollar under pressure. These dual drivers skew AUD/INR toward the downside over the next 7 days.",
-    "invalidation_text": "A sharp rebound in crude oil prices combined with a dovish collapse in Fed hike odds would invalidate this bearish outlook.",
-    "baseline_spot": 58.949,
-    "target_date_str": "2026-12-24",
+    "bias": "neutral",
+    "confidence": 65,
+    "summary_text": "Elevated Fed hike expectations constrain AUD upside, while soft US monthly inflation and steady crude prices prevent sharp rupee outperformance. This creates balanced cross-currents, likely keeping AUD/INR range-bound over the next seven days.",
+    "invalidation_text": "A sharp shift in Fed rate hike pricing or an oil supply shock would trigger a directional breakout.",
+    "baseline_spot": 59.711,
+    "target_date_str": "2026-12-28",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-17T11:24:07.563931+00:00",
+    "created_at": "2026-12-21T00:16:36.425553+00:00",
     "key_drivers": [
-      "WTI crude decline strengthening INR (down)",
-      "Elevated Fed rate hike odds pressuring AUD (down)",
-      "Moderating US inflation providing modest support (up)"
+      "Fed Jan 2027 hike odds at 83% (bearish AUD)",
+      "Subdued US monthly inflation forecast (bullish AUD)",
+      "Firm crude prices near $81/bbl (neutral/bearish INR)"
     ]
   }
 }

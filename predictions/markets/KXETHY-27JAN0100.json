@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2027-01-01T05:00:00Z",
     "result_value": null,
-    "updated_at": "2026-12-20T00:05:01.945911+00:00"
+    "updated_at": "2026-12-21T00:16:03.240282+00:00"
   },
   "snapshots": [
     {
@@ -491,16 +491,30 @@
     {
       "id": 830,
       "date_str": "2026-12-20",
-      "ts": 1797725100,
+      "ts": 1797742800,
       "source": "kalshi",
       "topic": "ETH",
       "event_ticker": "KXETHY-27JAN0100",
-      "implied_value": 1574.6239,
-      "actual_value": 1557.47,
-      "volume": 13269238.09,
-      "avg_spread": 0.004,
+      "implied_value": 1548.4365,
+      "actual_value": 1563.24653043496,
+      "volume": 16666.98,
+      "avg_spread": 0.0072,
       "low_liquidity": 0,
-      "raw_prob_sum": 1.01
+      "raw_prob_sum": 1.0025
+    },
+    {
+      "id": 902,
+      "date_str": "2026-12-21",
+      "ts": 1797812162,
+      "source": "kalshi",
+      "topic": "ETH",
+      "event_ticker": "KXETHY-27JAN0100",
+      "implied_value": 1547.2874,
+      "actual_value": 1534.72,
+      "volume": 13285540.53,
+      "avg_spread": 0.0032,
+      "low_liquidity": 0,
+      "raw_prob_sum": 0.9925
     }
   ],
   "signals": [
@@ -626,25 +640,25 @@
     "created_at": "2026-12-17T02:24:30.837104+00:00"
   },
   "ai_forecast": {
-    "id": 2,
+    "id": 8,
     "topic": "ETH",
-    "date_str": "2026-12-17",
+    "date_str": "2026-12-21",
     "horizon": "7d",
     "bias": "bearish",
-    "confidence": 68,
-    "summary_text": "Heavy Fed rate hike odds and minimal liquidity easing create significant macro headwinds for ETH over the next week, outweighing mild relief from cooling inflation.",
-    "invalidation_text": "A sharp dovish pivot in Fed rate expectations or renewed Bitcoin upward momentum would invalidate this bearish outlook.",
-    "baseline_spot": 1389.84,
-    "target_date_str": "2026-12-24",
+    "confidence": 65,
+    "summary_text": "Hawkish Fed hike expectations and tight liquidity outlooks outweigh cooling inflation signals, keeping ETH under pressure. Lingering equity pullback risks further dampen near-term crypto risk appetite over the next seven days.",
+    "invalidation_text": "A sharp dovish collapse in Fed rate hike probabilities or a broad crypto rally would invalidate this outlook.",
+    "baseline_spot": 1534.72,
+    "target_date_str": "2026-12-28",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-17T02:24:48.431405+00:00",
+    "created_at": "2026-12-21T00:16:11.668835+00:00",
     "key_drivers": [
-      "79% Fed rate hike probability (bearish)",
-      "Negligible rate cuts priced (bearish)",
-      "Cooling monthly inflation prints (bullish)"
+      "High Fed rate hike odds (down)",
+      "Tight liquidity with minimal cuts priced (down)",
+      "Cooling monthly US inflation (up)"
     ]
   }
 }
