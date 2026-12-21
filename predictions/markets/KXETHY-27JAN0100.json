@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2027-01-01T05:00:00Z",
     "result_value": null,
-    "updated_at": "2026-12-21T00:16:03.240282+00:00"
+    "updated_at": "2026-12-21T02:02:28.451033+00:00"
   },
   "snapshots": [
     {
@@ -505,16 +505,16 @@
     {
       "id": 902,
       "date_str": "2026-12-21",
-      "ts": 1797812162,
+      "ts": 1797818547,
       "source": "kalshi",
       "topic": "ETH",
       "event_ticker": "KXETHY-27JAN0100",
-      "implied_value": 1547.2874,
-      "actual_value": 1534.72,
-      "volume": 13285540.53,
-      "avg_spread": 0.0032,
+      "implied_value": 1538.0496,
+      "actual_value": 1518.81,
+      "volume": 13286159.52,
+      "avg_spread": 0.0016,
       "low_liquidity": 0,
-      "raw_prob_sum": 0.9925
+      "raw_prob_sum": 0.992
     }
   ],
   "signals": [
@@ -524,13 +524,13 @@
       "signal_key": "btc_outlook",
       "date_str": "2026-12-21",
       "label": "Bitcoin Outlook \u00b7 Year-End",
-      "reading_text": "$46,470 (flat vs. today)",
+      "reading_text": "$46,363 (+0.6% vs. today)",
       "impact_text": "Neutral for ETH",
       "impact_direction": "neutral",
-      "raw_value": 46469.7071,
+      "raw_value": 46362.7402,
       "prev_raw_value": 48364.1014,
       "prev_date_str": "2026-12-14",
-      "delta_7d": -1894.3943
+      "delta_7d": -2001.3612
     },
     {
       "id": 425,
@@ -538,7 +538,7 @@
       "signal_key": "fed_decision",
       "date_str": "2026-12-21",
       "label": "Fed Rate Outlook \u00b7 Jan 2027",
-      "reading_text": "85% hike \u00b7 14% hold",
+      "reading_text": "84% hike \u00b7 15% hold",
       "impact_text": "Headwind for ETH",
       "impact_direction": "down",
       "raw_value": 1.0,
@@ -594,7 +594,7 @@
       "signal_key": "us_gdp",
       "date_str": "2026-12-21",
       "label": "US Real GDP \u00b7 Jan 2027",
-      "reading_text": "2.0% implied",
+      "reading_text": "1.9% implied",
       "impact_text": "Steady growth outlook",
       "impact_direction": "neutral",
       "raw_value": 1.95,
@@ -611,10 +611,10 @@
       "reading_text": "+76k jobs implied",
       "impact_text": "Balanced labor market",
       "impact_direction": "neutral",
-      "raw_value": 75.5,
+      "raw_value": 75.6,
       "prev_raw_value": 78.4,
       "prev_date_str": "2026-12-17",
-      "delta_7d": -2.9
+      "delta_7d": -2.8
     },
     {
       "id": 447,
@@ -622,13 +622,13 @@
       "signal_key": "sp500_outlook",
       "date_str": "2026-12-21",
       "label": "S&P 500 Outlook \u00b7 Kalshi",
-      "reading_text": "7,295 (-0.1% vs. spot)",
+      "reading_text": "7,286 (-0.2% vs. spot)",
       "impact_text": "Equities neutral for ETH",
       "impact_direction": "neutral",
-      "raw_value": 7295.22,
+      "raw_value": 7285.56,
       "prev_raw_value": 7000.76,
       "prev_date_str": "2026-12-17",
-      "delta_7d": 294.46
+      "delta_7d": 284.8
     }
   ],
   "weekly_insight": {

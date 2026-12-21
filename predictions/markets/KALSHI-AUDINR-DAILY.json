@@ -48,7 +48,7 @@
       "signal_key": "fed_decision",
       "date_str": "2026-12-21",
       "label": "Fed Rate Outlook \u00b7 Jan 2027",
-      "reading_text": "85% hike \u00b7 14% hold",
+      "reading_text": "84% hike \u00b7 15% hold",
       "impact_text": "Pressures AUD/INR",
       "impact_direction": "down",
       "raw_value": 1.0,
@@ -90,13 +90,13 @@
       "signal_key": "oil_outlook",
       "date_str": "2026-12-21",
       "label": "WTI Crude Oil \u00b7 Kalshi",
-      "reading_text": "$81.10/bbl (\u20b97,487/bbl)",
+      "reading_text": "$81.26/bbl (\u20b97,501/bbl)",
       "impact_text": "Steady oil \u00b7 neutral for INR",
       "impact_direction": "neutral",
-      "raw_value": 81.1025,
+      "raw_value": 81.26,
       "prev_raw_value": 77.5175,
       "prev_date_str": "2026-12-14",
-      "delta_7d": 3.585
+      "delta_7d": 3.7425
     }
   ],
   "weekly_insight": null,

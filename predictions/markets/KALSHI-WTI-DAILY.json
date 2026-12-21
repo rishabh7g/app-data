@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2026-12-21T23:30:00Z",
     "result_value": null,
-    "updated_at": "2026-12-21T00:16:54.119621+00:00"
+    "updated_at": "2026-12-21T02:03:19.863321+00:00"
   },
   "snapshots": [
     {
@@ -407,14 +407,14 @@
     {
       "id": 939,
       "date_str": "2026-12-21",
-      "ts": 1797812162,
+      "ts": 1797818547,
       "source": "kalshi",
       "topic": "WTI Oil",
       "event_ticker": "KALSHI-WTI-DAILY",
-      "implied_value": 81.1025,
-      "actual_value": 81.13,
-      "volume": 10132.0,
-      "avg_spread": 0.0129,
+      "implied_value": 81.24,
+      "actual_value": 81.36,
+      "volume": 10815.72,
+      "avg_spread": 0.0245,
       "low_liquidity": 0,
       "raw_prob_sum": 1.0
     }
@@ -426,7 +426,7 @@
       "signal_key": "fed_decision",
       "date_str": "2026-12-21",
       "label": "Fed Rate Outlook \u00b7 Jan 2027",
-      "reading_text": "85% hike \u00b7 14% hold",
+      "reading_text": "84% hike \u00b7 15% hold",
       "impact_text": "High rates cool oil demand",
       "impact_direction": "down",
       "raw_value": 1.0,
@@ -510,7 +510,7 @@
       "signal_key": "us_gdp",
       "date_str": "2026-12-21",
       "label": "US Real GDP \u00b7 Jan 2027",
-      "reading_text": "2.0% implied",
+      "reading_text": "1.9% implied",
       "impact_text": "Steady growth outlook",
       "impact_direction": "neutral",
       "raw_value": 1.95,
@@ -527,10 +527,10 @@
       "reading_text": "+76k jobs implied",
       "impact_text": "Balanced labor market",
       "impact_direction": "neutral",
-      "raw_value": 75.5,
+      "raw_value": 75.6,
       "prev_raw_value": 78.4,
       "prev_date_str": "2026-12-17",
-      "delta_7d": -2.9
+      "delta_7d": -2.8
     },
     {
       "id": 446,
