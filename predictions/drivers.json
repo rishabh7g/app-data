@@ -3,60 +3,60 @@
     "AUD/INR": {
       "signals": [
         {
-          "id": 474,
+          "id": 497,
           "topic": "AUD/INR",
           "signal_key": "fed_decision",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "Fed Rate Outlook \u00b7 Jan 2027",
-          "reading_text": "84% hike \u00b7 15% hold",
+          "reading_text": "85% hike \u00b7 14% hold",
           "impact_text": "Pressures AUD/INR",
           "impact_direction": "down",
           "raw_value": 1.0,
           "prev_raw_value": 1.0,
-          "prev_date_str": "2026-12-15",
+          "prev_date_str": "2026-12-16",
           "delta_7d": 0.0
         },
         {
-          "id": 478,
+          "id": 501,
           "topic": "AUD/INR",
           "signal_key": "us_inflation",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Inflation \u00b7 Jan 2027",
-          "reading_text": "-0.08% monthly rise",
+          "reading_text": "-0.09% monthly rise",
           "impact_text": "Eases Fed hike pressure",
           "impact_direction": "up",
-          "raw_value": -0.0795,
-          "prev_raw_value": -0.088,
-          "prev_date_str": "2026-12-15",
-          "delta_7d": 0.0085
+          "raw_value": -0.085,
+          "prev_raw_value": -0.0925,
+          "prev_date_str": "2026-12-16",
+          "delta_7d": 0.0075
         },
         {
-          "id": 481,
+          "id": 504,
           "topic": "AUD/INR",
           "signal_key": "crude_oil",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Crude Supply \u00b7 23 Dec",
-          "reading_text": "422.0M barrels",
+          "reading_text": "422.3M barrels",
           "impact_text": "Higher oil can weaken INR",
           "impact_direction": "neutral",
-          "raw_value": 422.04,
-          "prev_raw_value": 425.02,
-          "prev_date_str": "2026-12-15",
-          "delta_7d": -2.98
+          "raw_value": 422.275,
+          "prev_raw_value": 424.39,
+          "prev_date_str": "2026-12-16",
+          "delta_7d": -2.115
         },
         {
-          "id": 484,
+          "id": 507,
           "topic": "AUD/INR",
           "signal_key": "oil_outlook",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "WTI Crude Oil \u00b7 Kalshi",
-          "reading_text": "$81.80/bbl (\u20b97,557/bbl)",
+          "reading_text": "$84.27/bbl (\u20b97,820/bbl)",
           "impact_text": "Steady oil \u00b7 neutral for INR",
           "impact_direction": "neutral",
-          "raw_value": 81.8,
-          "prev_raw_value": 77.3225,
-          "prev_date_str": "2026-12-15",
-          "delta_7d": 4.4775
+          "raw_value": 84.2675,
+          "prev_raw_value": 75.54,
+          "prev_date_str": "2026-12-16",
+          "delta_7d": 8.7275
         }
       ],
       "summary_counts": {
@@ -139,68 +139,83 @@
       },
       "price_forecasts": {
         "1d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2026-12-23",
+          "forecast_date": "2026-12-23",
+          "target_date": "2026-12-24",
           "horizon": "1d",
-          "baseline_spot": 59.884,
-          "predicted_price": 59.87,
-          "predicted_pct": -0.02,
-          "range_low": 59.57,
-          "range_high": 60.17,
+          "baseline_spot": 60.275,
+          "predicted_price": 60.31,
+          "predicted_pct": 0.06,
+          "range_low": 60.01,
+          "range_high": 60.61,
           "volatility_1d": 0.005,
-          "confidence": 50,
-          "rationale": "AUD/INR is expected to remain largely range-bound as cooling monthly US inflation offsets lingering Fed rate hike pressures amid steady oil prices."
+          "confidence": 52,
+          "rationale": "Softening US inflation and recent underestimation of upside momentum counteract immediate pressure from hawkish Fed hike odds."
         },
         "7d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2026-12-29",
+          "forecast_date": "2026-12-23",
+          "target_date": "2026-12-30",
           "horizon": "7d",
-          "baseline_spot": 59.884,
-          "predicted_price": 59.78,
-          "predicted_pct": -0.18,
-          "range_low": 58.98,
-          "range_high": 60.57,
+          "baseline_spot": 60.275,
+          "predicted_price": 60.37,
+          "predicted_pct": 0.15,
+          "range_low": 59.57,
+          "range_high": 61.16,
           "volatility_1d": 0.005,
-          "confidence": 55,
-          "rationale": "Elevated expectations for Fed tightening maintain mild downward pressure on the cross despite recent soft US inflation prints."
+          "confidence": 48,
+          "rationale": "Cooling US inflation readings temper Fed tightening fears, while firm crude prices provide mild tailwinds by softening the rupee."
         },
         "30d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2027-01-21",
+          "forecast_date": "2026-12-23",
+          "target_date": "2027-01-22",
           "horizon": "30d",
-          "baseline_spot": 59.884,
-          "predicted_price": 59.57,
-          "predicted_pct": -0.52,
-          "range_low": 57.93,
-          "range_high": 61.21,
+          "baseline_spot": 60.275,
+          "predicted_price": 60.12,
+          "predicted_pct": -0.25,
+          "range_low": 58.47,
+          "range_high": 61.78,
           "volatility_1d": 0.005,
-          "confidence": 58,
-          "rationale": "A persistent hawkish Fed rate outlook outweighs modest inflation relief, leading to a gentle downward drift over the monthly horizon."
+          "confidence": 55,
+          "rationale": "Strong 85% Kalshi market odds of an eventual Fed rate hike are expected to assert renewed downward pressure on AUD/INR over the medium term."
         }
       },
       "latest_check": {
         "horizon": "1d",
-        "forecast_date": "2026-12-21",
-        "target_date": "2026-12-22",
-        "baseline_spot": 59.711,
-        "predicted_price": 59.69,
-        "range_low": 59.39,
-        "range_high": 59.99,
-        "actual_price": 59.88,
-        "pct_error": 0.33,
-        "within_range": true,
+        "forecast_date": "2026-12-22",
+        "target_date": "2026-12-23",
+        "baseline_spot": 59.884,
+        "predicted_price": 59.87,
+        "range_low": 59.57,
+        "range_high": 60.17,
+        "actual_price": 60.27,
+        "pct_error": 0.68,
+        "within_range": false,
         "direction_correct": false,
-        "variance_category": "normal_noise",
-        "variance_explanation": null,
-        "driver_deltas": []
+        "variance_category": "unmodeled_shock",
+        "variance_explanation": "Both tracked crude oil drivers had neutral expected impacts and cannot account for the upward move in the exchange rate. Consequently, the actual spot price exceeded the forecast range due to factors outside the tracked drivers.",
+        "driver_deltas": [
+          {
+            "label": "WTI Crude Oil \u00b7 Kalshi",
+            "before": 81.8,
+            "after": 84.27,
+            "delta": 2.47,
+            "impact_direction": "neutral"
+          },
+          {
+            "label": "US Crude Supply \u00b7 23 Dec",
+            "before": 422.04,
+            "after": 422.27,
+            "delta": 0.23,
+            "impact_direction": "neutral"
+          }
+        ]
       },
       "scorecard": {
         "1d": {
-          "graded_count": 1,
-          "mae_pct": 0.33,
-          "naive_mae_pct": 0.29,
-          "skill_score_pct": -12.2,
-          "within_range_pct": 100.0,
+          "graded_count": 2,
+          "mae_pct": 0.5,
+          "naive_mae_pct": 0.47,
+          "skill_score_pct": -6.2,
+          "within_range_pct": 50.0,
           "direction_hit_pct": 0.0
         },
         "7d": {
@@ -223,12 +238,12 @@
       "forecast_history": {
         "1d": [
           {
-            "forecast_date": "2026-12-22",
-            "target_date": "2026-12-23",
-            "baseline_spot": 59.884,
-            "predicted_price": 59.87,
-            "range_low": 59.57,
-            "range_high": 60.17,
+            "forecast_date": "2026-12-23",
+            "target_date": "2026-12-24",
+            "baseline_spot": 60.275,
+            "predicted_price": 60.31,
+            "range_low": 60.01,
+            "range_high": 60.61,
             "actual_price": null,
             "pct_error": null,
             "within_range": null,
@@ -236,6 +251,21 @@
             "variance_category": null,
             "variance_explanation": null,
             "graded_at": null
+          },
+          {
+            "forecast_date": "2026-12-22",
+            "target_date": "2026-12-23",
+            "baseline_spot": 59.884,
+            "predicted_price": 59.87,
+            "range_low": 59.57,
+            "range_high": 60.17,
+            "actual_price": 60.27,
+            "pct_error": 0.68,
+            "within_range": false,
+            "direction_correct": false,
+            "variance_category": "unmodeled_shock",
+            "variance_explanation": "Both tracked crude oil drivers had neutral expected impacts and cannot account for the upward move in the exchange rate. Consequently, the actual spot price exceeded the forecast range due to factors outside the tracked drivers.",
+            "graded_at": "2026-12-23T00:07:45.839873+00:00"
           },
           {
             "forecast_date": "2026-12-21",
@@ -254,6 +284,21 @@
           }
         ],
         "7d": [
+          {
+            "forecast_date": "2026-12-23",
+            "target_date": "2026-12-30",
+            "baseline_spot": 60.275,
+            "predicted_price": 60.37,
+            "range_low": 59.57,
+            "range_high": 61.16,
+            "actual_price": null,
+            "pct_error": null,
+            "within_range": null,
+            "direction_correct": null,
+            "variance_category": null,
+            "variance_explanation": null,
+            "graded_at": null
+          },
           {
             "forecast_date": "2026-12-22",
             "target_date": "2026-12-29",
@@ -286,6 +331,21 @@
           }
         ],
         "30d": [
+          {
+            "forecast_date": "2026-12-23",
+            "target_date": "2027-01-22",
+            "baseline_spot": 60.275,
+            "predicted_price": 60.12,
+            "range_low": 58.47,
+            "range_high": 61.78,
+            "actual_price": null,
+            "pct_error": null,
+            "within_range": null,
+            "direction_correct": null,
+            "variance_category": null,
+            "variance_explanation": null,
+            "graded_at": null
+          },
           {
             "forecast_date": "2026-12-22",
             "target_date": "2027-01-21",
@@ -336,66 +396,66 @@
           "delta_7d": 284.8
         },
         {
-          "id": 472,
+          "id": 495,
           "topic": "ETH",
           "signal_key": "btc_outlook",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "Bitcoin Outlook \u00b7 Year-End",
-          "reading_text": "$45,023 (flat vs. today)",
+          "reading_text": "$48,735 (+1.5% vs. today)",
           "impact_text": "Neutral for ETH",
           "impact_direction": "neutral",
-          "raw_value": 45023.268,
-          "prev_raw_value": 45829.9236,
-          "prev_date_str": "2026-12-15",
-          "delta_7d": -806.6556
+          "raw_value": 48734.7138,
+          "prev_raw_value": 44662.2935,
+          "prev_date_str": "2026-12-16",
+          "delta_7d": 4072.4203
         },
         {
-          "id": 473,
+          "id": 496,
           "topic": "ETH",
           "signal_key": "fed_decision",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "Fed Rate Outlook \u00b7 Jan 2027",
-          "reading_text": "84% hike \u00b7 15% hold",
+          "reading_text": "85% hike \u00b7 14% hold",
           "impact_text": "Headwind for ETH",
           "impact_direction": "down",
           "raw_value": 1.0,
           "prev_raw_value": 1.0,
-          "prev_date_str": "2026-12-15",
+          "prev_date_str": "2026-12-16",
           "delta_7d": 0.0
         },
         {
-          "id": 477,
+          "id": 500,
           "topic": "ETH",
           "signal_key": "us_inflation",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Inflation \u00b7 Jan 2027",
-          "reading_text": "-0.08% monthly rise",
+          "reading_text": "-0.09% monthly rise",
           "impact_text": "Cooling prices help ETH",
           "impact_direction": "up",
-          "raw_value": -0.0795,
-          "prev_raw_value": -0.088,
-          "prev_date_str": "2026-12-15",
-          "delta_7d": 0.0085
+          "raw_value": -0.085,
+          "prev_raw_value": -0.0925,
+          "prev_date_str": "2026-12-16",
+          "delta_7d": 0.0075
         },
         {
-          "id": 487,
+          "id": 510,
           "topic": "ETH",
           "signal_key": "recession_2027",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Recession Odds \u00b7 2027",
-          "reading_text": "26% chance",
+          "reading_text": "28% chance",
           "impact_text": "Moderate macro risk",
           "impact_direction": "neutral",
-          "raw_value": 26.0,
+          "raw_value": 28.0,
           "prev_raw_value": 28.0,
           "prev_date_str": "2026-12-17",
-          "delta_7d": -2.0
+          "delta_7d": 0.0
         },
         {
-          "id": 488,
+          "id": 511,
           "topic": "ETH",
           "signal_key": "rate_cut_count",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "Expected Fed Cuts \u00b7 Kalshi",
           "reading_text": "0.1 cuts priced",
           "impact_text": "Fewer cuts tighten liquidity",
@@ -406,32 +466,32 @@
           "delta_7d": -0.01
         },
         {
-          "id": 491,
+          "id": 514,
           "topic": "ETH",
           "signal_key": "us_gdp",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Real GDP \u00b7 Jan 2027",
           "reading_text": "1.9% implied",
           "impact_text": "Steady growth outlook",
           "impact_direction": "neutral",
-          "raw_value": 1.91,
+          "raw_value": 1.93,
           "prev_raw_value": 2.02,
           "prev_date_str": "2026-12-17",
-          "delta_7d": -0.11
+          "delta_7d": -0.09
         },
         {
-          "id": 493,
+          "id": 516,
           "topic": "ETH",
           "signal_key": "us_payrolls",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Payrolls \u00b7 Jan 2027",
-          "reading_text": "+75k jobs implied",
+          "reading_text": "+76k jobs implied",
           "impact_text": "Balanced labor market",
           "impact_direction": "neutral",
-          "raw_value": 75.1,
+          "raw_value": 75.5,
           "prev_raw_value": 78.4,
           "prev_date_str": "2026-12-17",
-          "delta_7d": -3.3
+          "delta_7d": -2.9
         }
       ],
       "summary_counts": {
@@ -514,69 +574,98 @@
       },
       "price_forecasts": {
         "1d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2026-12-23",
+          "forecast_date": "2026-12-23",
+          "target_date": "2026-12-24",
           "horizon": "1d",
-          "baseline_spot": 1484.24,
-          "predicted_price": 1478.3,
-          "predicted_pct": -0.4,
-          "range_low": 1426.35,
-          "range_high": 1530.25,
+          "baseline_spot": 1543.85,
+          "predicted_price": 1553.11,
+          "predicted_pct": 0.6,
+          "range_low": 1499.08,
+          "range_high": 1607.15,
           "volatility_1d": 0.035,
-          "confidence": 52,
-          "rationale": "Dominant hawkish Fed hike probabilities exert a slight immediate drag despite neutral equity and Bitcoin signals."
+          "confidence": 55,
+          "rationale": "Strong upward momentum in the Bitcoin outlook provides short-term positive spillover that counters tight Fed pricing, addressing recent underprediction misses."
         },
         "7d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2026-12-29",
+          "forecast_date": "2026-12-23",
+          "target_date": "2026-12-30",
           "horizon": "7d",
-          "baseline_spot": 1484.24,
-          "predicted_price": 1461.98,
-          "predicted_pct": -1.5,
-          "range_low": 1324.53,
-          "range_high": 1599.42,
+          "baseline_spot": 1543.85,
+          "predicted_price": 1562.38,
+          "predicted_pct": 1.2,
+          "range_low": 1419.41,
+          "range_high": 1705.34,
           "volatility_1d": 0.035,
-          "confidence": 56,
-          "rationale": "Tightening liquidity from low expected rate cuts and high rate hike odds outweighs mild support from cooling inflation."
+          "confidence": 50,
+          "rationale": "Cooling inflation data and robust crypto market momentum offset headwinds from restrictive monetary policy expectations."
         },
         "30d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2027-01-21",
+          "forecast_date": "2026-12-23",
+          "target_date": "2027-01-22",
           "horizon": "30d",
-          "baseline_spot": 1484.24,
-          "predicted_price": 1427.84,
-          "predicted_pct": -3.8,
-          "range_low": 1143.31,
-          "range_high": 1712.37,
+          "baseline_spot": 1543.85,
+          "predicted_price": 1516.06,
+          "predicted_pct": -1.8,
+          "range_low": 1220.1,
+          "range_high": 1812.02,
           "volatility_1d": 0.035,
-          "confidence": 58,
-          "rationale": "Persistent monetary policy headwinds via an 84% rate hike probability create a sustained medium-term ceiling on ETH."
+          "confidence": 45,
+          "rationale": "High probabilities of Fed rate hikes and minimal priced cuts create persistent liquidity headwinds that eventually weigh on valuation."
         }
       },
       "latest_check": {
         "horizon": "1d",
-        "forecast_date": "2026-12-21",
-        "target_date": "2026-12-22",
-        "baseline_spot": 1518.01,
-        "predicted_price": 1514.97,
-        "range_low": 1461.84,
-        "range_high": 1568.1,
-        "actual_price": 1484.24,
-        "pct_error": -2.03,
-        "within_range": true,
-        "direction_correct": true,
-        "variance_category": "normal_noise",
-        "variance_explanation": null,
-        "driver_deltas": []
+        "forecast_date": "2026-12-22",
+        "target_date": "2026-12-23",
+        "baseline_spot": 1484.24,
+        "predicted_price": 1478.3,
+        "range_low": 1426.35,
+        "range_high": 1530.25,
+        "actual_price": 1543.85,
+        "pct_error": 4.43,
+        "within_range": false,
+        "direction_correct": false,
+        "variance_category": "wrong_sensitivity",
+        "variance_explanation": "The Bitcoin Outlook driver experienced a large increase of 3,711.45 points, but was assigned a neutral impact direction in the model. This neutral sensitivity prevented the forecast range from accounting for the upward movement, resulting in the spot price exceeding the upper bound.",
+        "driver_deltas": [
+          {
+            "label": "Bitcoin Outlook \u00b7 Year-End",
+            "before": 45023.27,
+            "after": 48734.71,
+            "delta": 3711.45,
+            "impact_direction": "neutral"
+          },
+          {
+            "label": "US Recession Odds \u00b7 2027",
+            "before": 26.0,
+            "after": 28.0,
+            "delta": 2.0,
+            "impact_direction": "neutral"
+          },
+          {
+            "label": "US Payrolls \u00b7 Jan 2027",
+            "before": 75.1,
+            "after": 75.5,
+            "delta": 0.4,
+            "impact_direction": "neutral"
+          },
+          {
+            "label": "US Real GDP \u00b7 Jan 2027",
+            "before": 1.91,
+            "after": 1.93,
+            "delta": 0.02,
+            "impact_direction": "neutral"
+          }
+        ]
       },
       "scorecard": {
         "1d": {
-          "graded_count": 1,
-          "mae_pct": 2.03,
-          "naive_mae_pct": 2.22,
-          "skill_score_pct": 8.8,
-          "within_range_pct": 100.0,
-          "direction_hit_pct": 100.0
+          "graded_count": 2,
+          "mae_pct": 3.23,
+          "naive_mae_pct": 3.12,
+          "skill_score_pct": -3.6,
+          "within_range_pct": 50.0,
+          "direction_hit_pct": 50.0
         },
         "7d": {
           "graded_count": 0,
@@ -598,12 +687,12 @@
       "forecast_history": {
         "1d": [
           {
-            "forecast_date": "2026-12-22",
-            "target_date": "2026-12-23",
-            "baseline_spot": 1484.24,
-            "predicted_price": 1478.3,
-            "range_low": 1426.35,
-            "range_high": 1530.25,
+            "forecast_date": "2026-12-23",
+            "target_date": "2026-12-24",
+            "baseline_spot": 1543.85,
+            "predicted_price": 1553.11,
+            "range_low": 1499.08,
+            "range_high": 1607.15,
             "actual_price": null,
             "pct_error": null,
             "within_range": null,
@@ -611,6 +700,21 @@
             "variance_category": null,
             "variance_explanation": null,
             "graded_at": null
+          },
+          {
+            "forecast_date": "2026-12-22",
+            "target_date": "2026-12-23",
+            "baseline_spot": 1484.24,
+            "predicted_price": 1478.3,
+            "range_low": 1426.35,
+            "range_high": 1530.25,
+            "actual_price": 1543.85,
+            "pct_error": 4.43,
+            "within_range": false,
+            "direction_correct": false,
+            "variance_category": "wrong_sensitivity",
+            "variance_explanation": "The Bitcoin Outlook driver experienced a large increase of 3,711.45 points, but was assigned a neutral impact direction in the model. This neutral sensitivity prevented the forecast range from accounting for the upward movement, resulting in the spot price exceeding the upper bound.",
+            "graded_at": "2026-12-23T00:07:45.839873+00:00"
           },
           {
             "forecast_date": "2026-12-21",
@@ -629,6 +733,21 @@
           }
         ],
         "7d": [
+          {
+            "forecast_date": "2026-12-23",
+            "target_date": "2026-12-30",
+            "baseline_spot": 1543.85,
+            "predicted_price": 1562.38,
+            "range_low": 1419.41,
+            "range_high": 1705.34,
+            "actual_price": null,
+            "pct_error": null,
+            "within_range": null,
+            "direction_correct": null,
+            "variance_category": null,
+            "variance_explanation": null,
+            "graded_at": null
+          },
           {
             "forecast_date": "2026-12-22",
             "target_date": "2026-12-29",
@@ -661,6 +780,21 @@
           }
         ],
         "30d": [
+          {
+            "forecast_date": "2026-12-23",
+            "target_date": "2027-01-22",
+            "baseline_spot": 1543.85,
+            "predicted_price": 1516.06,
+            "range_low": 1220.1,
+            "range_high": 1812.02,
+            "actual_price": null,
+            "pct_error": null,
+            "within_range": null,
+            "direction_correct": null,
+            "variance_category": null,
+            "variance_explanation": null,
+            "graded_at": null
+          },
           {
             "forecast_date": "2026-12-22",
             "target_date": "2027-01-21",
@@ -745,52 +879,52 @@
     "WTI Oil": {
       "signals": [
         {
-          "id": 476,
+          "id": 499,
           "topic": "WTI Oil",
           "signal_key": "fed_decision",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "Fed Rate Outlook \u00b7 Jan 2027",
-          "reading_text": "84% hike \u00b7 15% hold",
+          "reading_text": "85% hike \u00b7 14% hold",
           "impact_text": "High rates cool oil demand",
           "impact_direction": "down",
           "raw_value": 1.0,
           "prev_raw_value": 1.0,
-          "prev_date_str": "2026-12-15",
+          "prev_date_str": "2026-12-16",
           "delta_7d": 0.0
         },
         {
-          "id": 480,
+          "id": 503,
           "topic": "WTI Oil",
           "signal_key": "us_inflation",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Inflation \u00b7 Jan 2027",
-          "reading_text": "-0.08% monthly rise",
+          "reading_text": "-0.09% monthly rise",
           "impact_text": "Eases Fed hike pressure",
           "impact_direction": "up",
-          "raw_value": -0.0795,
-          "prev_raw_value": -0.088,
-          "prev_date_str": "2026-12-15",
-          "delta_7d": 0.0085
+          "raw_value": -0.085,
+          "prev_raw_value": -0.0925,
+          "prev_date_str": "2026-12-16",
+          "delta_7d": 0.0075
         },
         {
-          "id": 482,
+          "id": 505,
           "topic": "WTI Oil",
           "signal_key": "crude_oil",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Crude Supply \u00b7 23 Dec",
-          "reading_text": "422.0M barrels",
+          "reading_text": "422.3M barrels",
           "impact_text": "Inventory levels drive crude",
           "impact_direction": "neutral",
-          "raw_value": 422.04,
-          "prev_raw_value": 425.02,
-          "prev_date_str": "2026-12-15",
-          "delta_7d": -2.98
+          "raw_value": 422.275,
+          "prev_raw_value": 424.39,
+          "prev_date_str": "2026-12-16",
+          "delta_7d": -2.115
         },
         {
-          "id": 485,
+          "id": 508,
           "topic": "WTI Oil",
           "signal_key": "hormuz_norm",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "Strait of Hormuz Normal \u00b7 Before Jan 1, 2027",
           "reading_text": "0% chance",
           "impact_text": "Persistent transit risk supports oil",
@@ -801,24 +935,24 @@
           "delta_7d": 0.0
         },
         {
-          "id": 486,
+          "id": 509,
           "topic": "WTI Oil",
           "signal_key": "recession_2027",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Recession Odds \u00b7 2027",
-          "reading_text": "26% chance",
+          "reading_text": "28% chance",
           "impact_text": "Moderate recession risk",
           "impact_direction": "neutral",
-          "raw_value": 26.0,
+          "raw_value": 28.0,
           "prev_raw_value": 28.0,
           "prev_date_str": "2026-12-17",
-          "delta_7d": -2.0
+          "delta_7d": 0.0
         },
         {
-          "id": 489,
+          "id": 512,
           "topic": "WTI Oil",
           "signal_key": "rate_cut_count",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "Expected Fed Cuts \u00b7 Kalshi",
           "reading_text": "0.1 cuts priced",
           "impact_text": "Tighter policy cools demand",
@@ -829,38 +963,38 @@
           "delta_7d": -0.01
         },
         {
-          "id": 490,
+          "id": 513,
           "topic": "WTI Oil",
           "signal_key": "us_gdp",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Real GDP \u00b7 Jan 2027",
           "reading_text": "1.9% implied",
           "impact_text": "Steady growth outlook",
           "impact_direction": "neutral",
-          "raw_value": 1.91,
+          "raw_value": 1.93,
           "prev_raw_value": 2.02,
           "prev_date_str": "2026-12-17",
-          "delta_7d": -0.11
+          "delta_7d": -0.09
         },
         {
-          "id": 492,
+          "id": 515,
           "topic": "WTI Oil",
           "signal_key": "us_payrolls",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "US Payrolls \u00b7 Jan 2027",
-          "reading_text": "+75k jobs implied",
+          "reading_text": "+76k jobs implied",
           "impact_text": "Balanced labor market",
           "impact_direction": "neutral",
-          "raw_value": 75.1,
+          "raw_value": 75.5,
           "prev_raw_value": 78.4,
           "prev_date_str": "2026-12-17",
-          "delta_7d": -3.3
+          "delta_7d": -2.9
         },
         {
-          "id": 494,
+          "id": 517,
           "topic": "WTI Oil",
           "signal_key": "opec_exit",
-          "date_str": "2026-12-22",
+          "date_str": "2026-12-23",
           "label": "OPEC Exit Risk \u00b7 Before Jan 1, 2027",
           "reading_text": "6% chance",
           "impact_text": "OPEC cohesion intact",
@@ -951,68 +1085,97 @@
       },
       "price_forecasts": {
         "1d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2026-12-23",
+          "forecast_date": "2026-12-23",
+          "target_date": "2026-12-24",
           "horizon": "1d",
-          "baseline_spot": 81.78,
-          "predicted_price": 82.07,
-          "predicted_pct": 0.35,
-          "range_low": 80.27,
-          "range_high": 83.87,
+          "baseline_spot": 84.3,
+          "predicted_price": 84.64,
+          "predicted_pct": 0.4,
+          "range_low": 82.78,
+          "range_high": 86.49,
           "volatility_1d": 0.022,
-          "confidence": 60,
-          "rationale": "Persistent transit disruption risk in the Strait of Hormuz and recent inventory declines provide immediate upward price support."
+          "confidence": 52,
+          "rationale": "Severe Strait of Hormuz transit disruption risks and recent inventory draws provide immediate upward price support despite a hawkish rate environment."
         },
         "7d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2026-12-29",
+          "forecast_date": "2026-12-23",
+          "target_date": "2026-12-30",
           "horizon": "7d",
-          "baseline_spot": 81.78,
-          "predicted_price": 82.48,
-          "predicted_pct": 0.85,
-          "range_low": 77.72,
-          "range_high": 87.24,
+          "baseline_spot": 84.3,
+          "predicted_price": 85.23,
+          "predicted_pct": 1.1,
+          "range_low": 80.32,
+          "range_high": 90.13,
           "volatility_1d": 0.022,
           "confidence": 55,
-          "rationale": "Ongoing geopolitical supply concerns and intact OPEC cohesion outweigh mild headwinds from tight monetary policy over the weekly horizon."
+          "rationale": "Strong OPEC cohesion and acute Middle East transit risks counter the demand-dampening effect of restrictive monetary policy."
         },
         "30d": {
-          "forecast_date": "2026-12-22",
-          "target_date": "2027-01-21",
+          "forecast_date": "2026-12-23",
+          "target_date": "2027-01-22",
           "horizon": "30d",
-          "baseline_spot": 81.78,
-          "predicted_price": 80.8,
-          "predicted_pct": -1.2,
-          "range_low": 70.94,
-          "range_high": 90.65,
+          "baseline_spot": 84.3,
+          "predicted_price": 84.89,
+          "predicted_pct": 0.7,
+          "range_low": 74.73,
+          "range_high": 95.05,
           "volatility_1d": 0.022,
-          "confidence": 50,
-          "rationale": "High expected Fed policy rates and negligible rate cuts priced in dampen medium-term macroeconomic demand, offsetting geopolitical risk premiums."
+          "confidence": 48,
+          "rationale": "Persistent geopolitical supply premiums maintain a bullish floor, but elevated interest rates and modest economic growth cap extended gains."
         }
       },
       "latest_check": {
         "horizon": "1d",
-        "forecast_date": "2026-12-21",
-        "target_date": "2026-12-22",
-        "baseline_spot": 81.31,
-        "predicted_price": 81.51,
-        "range_low": 79.72,
-        "range_high": 83.3,
-        "actual_price": 81.78,
-        "pct_error": 0.33,
-        "within_range": true,
+        "forecast_date": "2026-12-22",
+        "target_date": "2026-12-23",
+        "baseline_spot": 81.78,
+        "predicted_price": 82.07,
+        "range_low": 80.27,
+        "range_high": 83.87,
+        "actual_price": 84.3,
+        "pct_error": 2.72,
+        "within_range": false,
         "direction_correct": true,
-        "variance_category": "normal_noise",
-        "variance_explanation": null,
-        "driver_deltas": []
+        "variance_category": "unmodeled_shock",
+        "variance_explanation": "All tracked Kalshi drivers registered neutral impact directions and minimal movement, failing to account for the price increase. Because the modeled drivers do not explain the upward move, the breach above the forecast range stems from unmodeled factors.",
+        "driver_deltas": [
+          {
+            "label": "US Recession Odds \u00b7 2027",
+            "before": 26.0,
+            "after": 28.0,
+            "delta": 2.0,
+            "impact_direction": "neutral"
+          },
+          {
+            "label": "US Payrolls \u00b7 Jan 2027",
+            "before": 75.1,
+            "after": 75.5,
+            "delta": 0.4,
+            "impact_direction": "neutral"
+          },
+          {
+            "label": "US Crude Supply \u00b7 23 Dec",
+            "before": 422.04,
+            "after": 422.27,
+            "delta": 0.23,
+            "impact_direction": "neutral"
+          },
+          {
+            "label": "US Real GDP \u00b7 Jan 2027",
+            "before": 1.91,
+            "after": 1.93,
+            "delta": 0.02,
+            "impact_direction": "neutral"
+          }
+        ]
       },
       "scorecard": {
         "1d": {
-          "graded_count": 1,
-          "mae_pct": 0.33,
-          "naive_mae_pct": 0.58,
-          "skill_score_pct": 42.7,
-          "within_range_pct": 100.0,
+          "graded_count": 2,
+          "mae_pct": 1.52,
+          "naive_mae_pct": 1.83,
+          "skill_score_pct": 16.7,
+          "within_range_pct": 50.0,
           "direction_hit_pct": 100.0
         },
         "7d": {
@@ -1035,12 +1198,12 @@
       "forecast_history": {
         "1d": [
           {
-            "forecast_date": "2026-12-22",
-            "target_date": "2026-12-23",
-            "baseline_spot": 81.78,
-            "predicted_price": 82.07,
-            "range_low": 80.27,
-            "range_high": 83.87,
+            "forecast_date": "2026-12-23",
+            "target_date": "2026-12-24",
+            "baseline_spot": 84.3,
+            "predicted_price": 84.64,
+            "range_low": 82.78,
+            "range_high": 86.49,
             "actual_price": null,
             "pct_error": null,
             "within_range": null,
@@ -1048,6 +1211,21 @@
             "variance_category": null,
             "variance_explanation": null,
             "graded_at": null
+          },
+          {
+            "forecast_date": "2026-12-22",
+            "target_date": "2026-12-23",
+            "baseline_spot": 81.78,
+            "predicted_price": 82.07,
+            "range_low": 80.27,
+            "range_high": 83.87,
+            "actual_price": 84.3,
+            "pct_error": 2.72,
+            "within_range": false,
+            "direction_correct": true,
+            "variance_category": "unmodeled_shock",
+            "variance_explanation": "All tracked Kalshi drivers registered neutral impact directions and minimal movement, failing to account for the price increase. Because the modeled drivers do not explain the upward move, the breach above the forecast range stems from unmodeled factors.",
+            "graded_at": "2026-12-23T00:07:45.839873+00:00"
           },
           {
             "forecast_date": "2026-12-21",
@@ -1066,6 +1244,21 @@
           }
         ],
         "7d": [
+          {
+            "forecast_date": "2026-12-23",
+            "target_date": "2026-12-30",
+            "baseline_spot": 84.3,
+            "predicted_price": 85.23,
+            "range_low": 80.32,
+            "range_high": 90.13,
+            "actual_price": null,
+            "pct_error": null,
+            "within_range": null,
+            "direction_correct": null,
+            "variance_category": null,
+            "variance_explanation": null,
+            "graded_at": null
+          },
           {
             "forecast_date": "2026-12-22",
             "target_date": "2026-12-29",
@@ -1098,6 +1291,21 @@
           }
         ],
         "30d": [
+          {
+            "forecast_date": "2026-12-23",
+            "target_date": "2027-01-22",
+            "baseline_spot": 84.3,
+            "predicted_price": 84.89,
+            "range_low": 74.73,
+            "range_high": 95.05,
+            "actual_price": null,
+            "pct_error": null,
+            "within_range": null,
+            "direction_correct": null,
+            "variance_category": null,
+            "variance_explanation": null,
+            "graded_at": null
+          },
           {
             "forecast_date": "2026-12-22",
             "target_date": "2027-01-21",

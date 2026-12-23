@@ -8,9 +8,9 @@
       "source": "kalshi",
       "market_type": "price_buckets",
       "status": "active",
-      "close_time": "2026-12-22T23:30:00Z",
+      "close_time": "2026-12-23T23:30:00Z",
       "result_value": null,
-      "updated_at": "2026-12-22T00:05:54.590128+00:00"
+      "updated_at": "2026-12-23T00:05:54.733516+00:00"
     },
     {
       "event_ticker": "KALSHI-AUDINR-DAILY",
@@ -22,7 +22,7 @@
       "status": "active",
       "close_time": "2026-12-25T22:00:00Z",
       "result_value": null,
-      "updated_at": "2026-12-22T00:05:17.122801+00:00"
+      "updated_at": "2026-12-23T00:05:17.128970+00:00"
     },
     {
       "event_ticker": "KXFEDDECISION-27JAN",
@@ -34,7 +34,7 @@
       "status": "active",
       "close_time": "2027-01-27T18:59:00Z",
       "result_value": null,
-      "updated_at": "2026-12-22T00:05:08.181264+00:00"
+      "updated_at": "2026-12-23T00:05:07.850829+00:00"
     },
     {
       "event_ticker": "KXETHY-27JAN0100",
@@ -46,7 +46,7 @@
       "status": "active",
       "close_time": "2027-01-01T05:00:00Z",
       "result_value": null,
-      "updated_at": "2026-12-22T00:05:02.309405+00:00"
+      "updated_at": "2026-12-23T00:05:02.339306+00:00"
     }
   ]
 }

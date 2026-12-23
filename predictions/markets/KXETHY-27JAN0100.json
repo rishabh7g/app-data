@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2027-01-01T05:00:00Z",
     "result_value": null,
-    "updated_at": "2026-12-22T00:05:02.309405+00:00"
+    "updated_at": "2026-12-23T00:05:02.339306+00:00"
   },
   "snapshots": [
     {
@@ -519,16 +519,30 @@
     {
       "id": 1049,
       "date_str": "2026-12-22",
-      "ts": 1797897900,
+      "ts": 1797915600,
       "source": "kalshi",
       "topic": "ETH",
       "event_ticker": "KXETHY-27JAN0100",
-      "implied_value": 1500.432,
-      "actual_value": 1484.51,
-      "volume": 13294520.49,
-      "avg_spread": 0.0024,
+      "implied_value": 1508.7594,
+      "actual_value": 1485.7776279036964,
+      "volume": 5408.7,
+      "avg_spread": 0.0034,
       "low_liquidity": 0,
-      "raw_prob_sum": 1.0015
+      "raw_prob_sum": 1.0055
+    },
+    {
+      "id": 1126,
+      "date_str": "2026-12-23",
+      "ts": 1797984300,
+      "source": "kalshi",
+      "topic": "ETH",
+      "event_ticker": "KXETHY-27JAN0100",
+      "implied_value": 1555.5233,
+      "actual_value": 1545.64,
+      "volume": 13302633.83,
+      "avg_spread": 0.0047,
+      "low_liquidity": 0,
+      "raw_prob_sum": 1.013
     }
   ],
   "signals": [
@@ -547,66 +561,66 @@
       "delta_7d": 284.8
     },
     {
-      "id": 472,
+      "id": 495,
       "topic": "ETH",
       "signal_key": "btc_outlook",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "label": "Bitcoin Outlook \u00b7 Year-End",
-      "reading_text": "$45,023 (flat vs. today)",
+      "reading_text": "$48,735 (+1.5% vs. today)",
       "impact_text": "Neutral for ETH",
       "impact_direction": "neutral",
-      "raw_value": 45023.268,
-      "prev_raw_value": 45829.9236,
-      "prev_date_str": "2026-12-15",
-      "delta_7d": -806.6556
+      "raw_value": 48734.7138,
+      "prev_raw_value": 44662.2935,
+      "prev_date_str": "2026-12-16",
+      "delta_7d": 4072.4203
     },
     {
-      "id": 473,
+      "id": 496,
       "topic": "ETH",
       "signal_key": "fed_decision",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "label": "Fed Rate Outlook \u00b7 Jan 2027",
-      "reading_text": "84% hike \u00b7 15% hold",
+      "reading_text": "85% hike \u00b7 14% hold",
       "impact_text": "Headwind for ETH",
       "impact_direction": "down",
       "raw_value": 1.0,
       "prev_raw_value": 1.0,
-      "prev_date_str": "2026-12-15",
+      "prev_date_str": "2026-12-16",
       "delta_7d": 0.0
     },
     {
-      "id": 477,
+      "id": 500,
       "topic": "ETH",
       "signal_key": "us_inflation",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "label": "US Inflation \u00b7 Jan 2027",
-      "reading_text": "-0.08% monthly rise",
+      "reading_text": "-0.09% monthly rise",
       "impact_text": "Cooling prices help ETH",
       "impact_direction": "up",
-      "raw_value": -0.0795,
-      "prev_raw_value": -0.088,
-      "prev_date_str": "2026-12-15",
-      "delta_7d": 0.0085
+      "raw_value": -0.085,
+      "prev_raw_value": -0.0925,
+      "prev_date_str": "2026-12-16",
+      "delta_7d": 0.0075
     },
     {
-      "id": 487,
+      "id": 510,
       "topic": "ETH",
       "signal_key": "recession_2027",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "label": "US Recession Odds \u00b7 2027",
-      "reading_text": "26% chance",
+      "reading_text": "28% chance",
       "impact_text": "Moderate macro risk",
       "impact_direction": "neutral",
-      "raw_value": 26.0,
+      "raw_value": 28.0,
       "prev_raw_value": 28.0,
       "prev_date_str": "2026-12-17",
-      "delta_7d": -2.0
+      "delta_7d": 0.0
     },
     {
-      "id": 488,
+      "id": 511,
       "topic": "ETH",
       "signal_key": "rate_cut_count",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "label": "Expected Fed Cuts \u00b7 Kalshi",
       "reading_text": "0.1 cuts priced",
       "impact_text": "Fewer cuts tighten liquidity",
@@ -617,32 +631,32 @@
       "delta_7d": -0.01
     },
     {
-      "id": 491,
+      "id": 514,
       "topic": "ETH",
       "signal_key": "us_gdp",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "label": "US Real GDP \u00b7 Jan 2027",
       "reading_text": "1.9% implied",
       "impact_text": "Steady growth outlook",
       "impact_direction": "neutral",
-      "raw_value": 1.91,
+      "raw_value": 1.93,
       "prev_raw_value": 2.02,
       "prev_date_str": "2026-12-17",
-      "delta_7d": -0.11
+      "delta_7d": -0.09
     },
     {
-      "id": 493,
+      "id": 516,
       "topic": "ETH",
       "signal_key": "us_payrolls",
-      "date_str": "2026-12-22",
+      "date_str": "2026-12-23",
       "label": "US Payrolls \u00b7 Jan 2027",
-      "reading_text": "+75k jobs implied",
+      "reading_text": "+76k jobs implied",
       "impact_text": "Balanced labor market",
       "impact_direction": "neutral",
-      "raw_value": 75.1,
+      "raw_value": 75.5,
       "prev_raw_value": 78.4,
       "prev_date_str": "2026-12-17",
-      "delta_7d": -3.3
+      "delta_7d": -2.9
     }
   ],
   "weekly_insight": {
