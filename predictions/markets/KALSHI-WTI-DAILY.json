@@ -612,25 +612,25 @@
     "created_at": "2026-12-13T00:21:16.027497+00:00"
   },
   "ai_forecast": {
-    "id": 9,
+    "id": 12,
     "topic": "WTI Oil",
-    "date_str": "2026-12-21",
+    "date_str": "2026-12-25",
     "horizon": "7d",
     "bias": "neutral",
-    "confidence": 60,
-    "summary_text": "Persistent Strait of Hormuz transit disruptions and steady OPEC cohesion support crude prices, while aggressive Fed rate hike pricing caps near-term upside below key $82\u2013$83 resistance.",
-    "invalidation_text": "A decisive de-escalation in Middle East shipping lanes or a sustained breakout above $83 would shift bias.",
-    "baseline_spot": 81.14,
-    "target_date_str": "2026-12-28",
+    "confidence": 65,
+    "summary_text": "Persistent transit bottlenecks in the Strait of Hormuz and OPEC cohesion provide a firm floor near $80. However, an 87% probability of a Fed rate hike and inventory builds cap upside over the next seven days.",
+    "invalidation_text": "A sudden restoration of normal Hormuz maritime traffic or an emergency Fed policy easing would break this range.",
+    "baseline_spot": 80.93,
+    "target_date_str": "2027-01-01",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-21T00:16:26.908689+00:00",
+    "created_at": "2026-12-25T00:15:26.652097+00:00",
     "key_drivers": [
-      "Strait of Hormuz transit disruption (bullish)",
-      "Hawkish Fed rate hike odds (bearish)",
-      "OPEC cohesion intact (bullish)"
+      "Strait of Hormuz transit risks (Bullish)",
+      "Fed Jan 2027 rate hike pricing (Bearish)",
+      "Rising US crude inventories (Bearish)"
     ]
   }
 }
