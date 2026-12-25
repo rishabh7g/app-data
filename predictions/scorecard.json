@@ -13,16 +13,16 @@
       "topic": "ETH",
       "source": "kalshi",
       "markets_tracked": 1,
-      "total_snapshots": 39,
-      "avg_mae": 66.66,
-      "avg_mape": 4.15,
+      "total_snapshots": 40,
+      "avg_mae": 65.69,
+      "avg_mape": 4.09,
       "avg_brier": null
     },
     {
       "topic": "Fed Hold (Jan)",
       "source": "kalshi",
       "markets_tracked": 1,
-      "total_snapshots": 39,
+      "total_snapshots": 40,
       "avg_mae": null,
       "avg_mape": null,
       "avg_brier": null
@@ -31,7 +31,7 @@
       "topic": "WTI Oil",
       "source": "kalshi",
       "markets_tracked": 1,
-      "total_snapshots": 32,
+      "total_snapshots": 33,
       "avg_mae": 0.16,
       "avg_mape": 0.2,
       "avg_brier": null
@@ -45,43 +45,100 @@
       "topic": "WTI Oil",
       "market_type": "price_buckets",
       "status": "active",
-      "close_time": "2026-12-24T23:30:00Z",
+      "close_time": "2026-12-28T23:30:00Z",
       "result_value": null,
-      "snapshots_count": 32,
-      "latest_date": "2026-12-24",
-      "latest_implied": 81.25,
-      "latest_actual": 81.19,
-      "latest_diff": 0.06,
-      "latest_pct_diff": 0.07,
+      "snapshots_count": 33,
+      "latest_date": "2026-12-25",
+      "latest_implied": 80.735,
+      "latest_actual": 80.93,
+      "latest_diff": -0.2,
+      "latest_pct_diff": -0.25,
       "mae": 0.16,
       "mape": 0.2,
       "brier_score": null,
       "latest_brier": null,
       "checkpoints": {
         "30d": {
-          "date": "2026-11-24",
-          "implied_value": 80.5075,
-          "actual_value": 80.43,
-          "diff": 0.08,
-          "pct_diff": 0.1,
+          "date": "2026-11-28",
+          "implied_value": 83.3725,
+          "actual_value": 83.08,
+          "diff": 0.29,
+          "pct_diff": 0.35,
           "brier": null
         },
         "7d": {
-          "date": "2026-12-17",
-          "implied_value": 77.565,
-          "actual_value": 79.52,
-          "diff": -1.95,
-          "pct_diff": -2.45,
+          "date": "2026-12-21",
+          "implied_value": 81.24,
+          "actual_value": 81.36,
+          "diff": -0.12,
+          "pct_diff": -0.15,
           "brier": null
         },
-        "1d": {
-          "date": "2026-12-23",
-          "implied_value": 84.27,
-          "actual_value": 84.3,
-          "diff": -0.03,
-          "pct_diff": -0.04,
+        "1d": null
+      }
+    },
+    {
+      "event_ticker": "KXFEDDECISION-27JAN",
+      "series_ticker": "KXFEDDECISION",
+      "title": "Will the Federal Reserve Hike rates by 0bps at their January 2027 meeting? (Fed maintains rate)",
+      "topic": "Fed Hold (Jan)",
+      "market_type": "binary",
+      "status": "active",
+      "close_time": "2027-01-27T18:59:00Z",
+      "result_value": null,
+      "snapshots_count": 40,
+      "latest_date": "2026-12-25",
+      "latest_implied": 0.125,
+      "latest_actual": null,
+      "latest_diff": null,
+      "latest_pct_diff": null,
+      "mae": null,
+      "mape": null,
+      "brier_score": null,
+      "latest_brier": null,
+      "checkpoints": {
+        "30d": null,
+        "7d": null,
+        "1d": null
+      }
+    },
+    {
+      "event_ticker": "KXETHY-27JAN0100",
+      "series_ticker": "KXETHY",
+      "title": "ETH price on Jan 1, 2027?",
+      "topic": "ETH",
+      "market_type": "price_buckets",
+      "status": "active",
+      "close_time": "2027-01-01T05:00:00Z",
+      "result_value": null,
+      "snapshots_count": 40,
+      "latest_date": "2026-12-25",
+      "latest_implied": 1577.5063,
+      "latest_actual": 1558.38,
+      "latest_diff": 19.13,
+      "latest_pct_diff": 1.23,
+      "mae": 65.69,
+      "mape": 4.09,
+      "brier_score": null,
+      "latest_brier": null,
+      "checkpoints": {
+        "30d": {
+          "date": "2026-12-02",
+          "implied_value": 1726.2917,
+          "actual_value": 1661.8703326442437,
+          "diff": 64.42,
+          "pct_diff": 3.88,
           "brier": null
-        }
+        },
+        "7d": {
+          "date": "2026-12-25",
+          "implied_value": 1577.5063,
+          "actual_value": 1558.38,
+          "diff": 19.13,
+          "pct_diff": 1.23,
+          "brier": null
+        },
+        "1d": null
       }
     },
     {
@@ -121,70 +178,6 @@
           "pct_diff": 0.12,
           "brier": null
         }
-      }
-    },
-    {
-      "event_ticker": "KXFEDDECISION-27JAN",
-      "series_ticker": "KXFEDDECISION",
-      "title": "Will the Federal Reserve Hike rates by 0bps at their January 2027 meeting? (Fed maintains rate)",
-      "topic": "Fed Hold (Jan)",
-      "market_type": "binary",
-      "status": "active",
-      "close_time": "2027-01-27T18:59:00Z",
-      "result_value": null,
-      "snapshots_count": 39,
-      "latest_date": "2026-12-24",
-      "latest_implied": 0.125,
-      "latest_actual": null,
-      "latest_diff": null,
-      "latest_pct_diff": null,
-      "mae": null,
-      "mape": null,
-      "brier_score": null,
-      "latest_brier": null,
-      "checkpoints": {
-        "30d": null,
-        "7d": null,
-        "1d": null
-      }
-    },
-    {
-      "event_ticker": "KXETHY-27JAN0100",
-      "series_ticker": "KXETHY",
-      "title": "ETH price on Jan 1, 2027?",
-      "topic": "ETH",
-      "market_type": "price_buckets",
-      "status": "active",
-      "close_time": "2027-01-01T05:00:00Z",
-      "result_value": null,
-      "snapshots_count": 39,
-      "latest_date": "2026-12-24",
-      "latest_implied": 1537.0415,
-      "latest_actual": 1525.61,
-      "latest_diff": 11.43,
-      "latest_pct_diff": 0.75,
-      "mae": 66.66,
-      "mape": 4.15,
-      "brier_score": null,
-      "latest_brier": null,
-      "checkpoints": {
-        "30d": {
-          "date": "2026-12-02",
-          "implied_value": 1726.2917,
-          "actual_value": 1661.8703326442437,
-          "diff": 64.42,
-          "pct_diff": 3.88,
-          "brier": null
-        },
-        "7d": {
-          "date": "2026-12-24",
-          "implied_value": 1537.0415,
-          "actual_value": 1525.61,
-          "diff": 11.43,
-          "pct_diff": 0.75,
-          "brier": null
-        },
-        "1d": null
       }
     }
   ]
