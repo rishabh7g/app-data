@@ -10,7 +10,7 @@
       "status": "active",
       "close_time": "2026-12-28T23:30:00Z",
       "result_value": null,
-      "updated_at": "2026-12-25T00:05:57.003412+00:00"
+      "updated_at": "2026-12-26T00:05:56.998749+00:00"
     },
     {
       "event_ticker": "KXFEDDECISION-27JAN",
@@ -22,7 +22,7 @@
       "status": "active",
       "close_time": "2027-01-27T18:59:00Z",
       "result_value": null,
-      "updated_at": "2026-12-25T00:05:07.772637+00:00"
+      "updated_at": "2026-12-26T00:05:06.901330+00:00"
     },
     {
       "event_ticker": "KXETHY-27JAN0100",
@@ -34,7 +34,7 @@
       "status": "active",
       "close_time": "2027-01-01T05:00:00Z",
       "result_value": null,
-      "updated_at": "2026-12-25T00:05:02.136777+00:00"
+      "updated_at": "2026-12-26T00:05:01.206906+00:00"
     },
     {
       "event_ticker": "KALSHI-AUDINR-DAILY",
