@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2027-01-27T18:59:00Z",
     "result_value": null,
-    "updated_at": "2026-12-26T00:05:06.901330+00:00"
+    "updated_at": "2026-12-27T00:05:07.536320+00:00"
   },
   "snapshots": [
     {
@@ -575,13 +575,27 @@
     {
       "id": 1409,
       "date_str": "2026-12-26",
-      "ts": 1798243500,
+      "ts": 1798261200,
       "source": "kalshi",
       "topic": "Fed Hold (Jan)",
       "event_ticker": "KXFEDDECISION-27JAN",
       "implied_value": 0.115,
       "actual_value": null,
-      "volume": 1637443.72,
+      "volume": 35733.23,
+      "avg_spread": 0.01,
+      "low_liquidity": 0,
+      "raw_prob_sum": 1.0
+    },
+    {
+      "id": 1494,
+      "date_str": "2026-12-27",
+      "ts": 1798329900,
+      "source": "kalshi",
+      "topic": "Fed Hold (Jan)",
+      "event_ticker": "KXFEDDECISION-27JAN",
+      "implied_value": 0.105,
+      "actual_value": null,
+      "volume": 1669885.27,
       "avg_spread": 0.01,
       "low_liquidity": 0,
       "raw_prob_sum": 1.0
