@@ -8,9 +8,21 @@
       "source": "kalshi",
       "market_type": "price_buckets",
       "status": "active",
-      "close_time": "2026-12-28T23:30:00Z",
+      "close_time": "2026-12-29T23:30:00Z",
       "result_value": null,
-      "updated_at": "2026-12-28T00:16:54.780675+00:00"
+      "updated_at": "2026-12-29T00:05:54.311864+00:00"
+    },
+    {
+      "event_ticker": "KALSHI-AUDINR-DAILY",
+      "series_ticker": "KXAUDUSDAW*KXUSDINRAD",
+      "title": "AUD to INR Exchange Rate (AUD/USD \u00d7 USD/INR)",
+      "topic": "AUD/INR",
+      "source": "kalshi",
+      "market_type": "price_buckets",
+      "status": "active",
+      "close_time": "2026-12-31T22:00:00Z",
+      "result_value": null,
+      "updated_at": "2026-12-29T00:05:16.805256+00:00"
     },
     {
       "event_ticker": "KXFEDDECISION-27JAN",
@@ -22,7 +34,7 @@
       "status": "active",
       "close_time": "2027-01-27T18:59:00Z",
       "result_value": null,
-      "updated_at": "2026-12-28T00:16:07.652423+00:00"
+      "updated_at": "2026-12-29T00:05:07.722305+00:00"
     },
     {
       "event_ticker": "KXETHY-27JAN0100",
@@ -34,19 +46,7 @@
       "status": "active",
       "close_time": "2027-01-01T05:00:00Z",
       "result_value": null,
-      "updated_at": "2026-12-28T00:16:02.085305+00:00"
-    },
-    {
-      "event_ticker": "KALSHI-AUDINR-DAILY",
-      "series_ticker": "KXAUDUSDAW*KXUSDINRAD",
-      "title": "AUD to INR Exchange Rate (AUD/USD \u00d7 USD/INR)",
-      "topic": "AUD/INR",
-      "source": "kalshi",
-      "market_type": "price_buckets",
-      "status": "active",
-      "close_time": "2026-12-25T22:00:00Z",
-      "result_value": null,
-      "updated_at": "2026-12-24T00:05:17.009456+00:00"
+      "updated_at": "2026-12-29T00:05:02.169170+00:00"
     }
   ]
 }

@@ -4,25 +4,25 @@
       "topic": "AUD/INR",
       "source": "kalshi",
       "markets_tracked": 1,
-      "total_snapshots": 5,
-      "avg_mae": 0.07,
-      "avg_mape": 0.12,
+      "total_snapshots": 6,
+      "avg_mae": 0.08,
+      "avg_mape": 0.13,
       "avg_brier": null
     },
     {
       "topic": "ETH",
       "source": "kalshi",
       "markets_tracked": 1,
-      "total_snapshots": 43,
-      "avg_mae": 62.91,
-      "avg_mape": 3.92,
+      "total_snapshots": 44,
+      "avg_mae": 61.82,
+      "avg_mape": 3.86,
       "avg_brier": null
     },
     {
       "topic": "Fed Hold (Jan)",
       "source": "kalshi",
       "markets_tracked": 1,
-      "total_snapshots": 43,
+      "total_snapshots": 44,
       "avg_mae": null,
       "avg_mape": null,
       "avg_brier": null
@@ -31,7 +31,7 @@
       "topic": "WTI Oil",
       "source": "kalshi",
       "markets_tracked": 1,
-      "total_snapshots": 36,
+      "total_snapshots": 37,
       "avg_mae": 0.16,
       "avg_mape": 0.2,
       "avg_brier": null
@@ -45,12 +45,12 @@
       "topic": "WTI Oil",
       "market_type": "price_buckets",
       "status": "active",
-      "close_time": "2026-12-28T23:30:00Z",
+      "close_time": "2026-12-29T23:30:00Z",
       "result_value": null,
-      "snapshots_count": 36,
-      "latest_date": "2026-12-28",
-      "latest_implied": 80.2125,
-      "latest_actual": 80.2,
+      "snapshots_count": 37,
+      "latest_date": "2026-12-29",
+      "latest_implied": 80.1225,
+      "latest_actual": 80.11,
       "latest_diff": 0.01,
       "latest_pct_diff": 0.01,
       "mae": 0.16,
@@ -59,27 +59,66 @@
       "latest_brier": null,
       "checkpoints": {
         "30d": {
-          "date": "2026-11-28",
-          "implied_value": 83.3725,
+          "date": "2026-11-29",
+          "implied_value": 83.2425,
           "actual_value": 83.08,
-          "diff": 0.29,
-          "pct_diff": 0.35,
+          "diff": 0.16,
+          "pct_diff": 0.19,
           "brier": null
         },
         "7d": {
-          "date": "2026-12-21",
-          "implied_value": 81.24,
-          "actual_value": 81.36,
-          "diff": -0.12,
-          "pct_diff": -0.15,
+          "date": "2026-12-22",
+          "implied_value": 81.805,
+          "actual_value": 81.79,
+          "diff": 0.02,
+          "pct_diff": 0.02,
           "brier": null
         },
         "1d": {
-          "date": "2026-12-27",
-          "implied_value": 81.075,
-          "actual_value": 80.63,
-          "diff": 0.45,
-          "pct_diff": 0.56,
+          "date": "2026-12-28",
+          "implied_value": 80.2125,
+          "actual_value": 80.2,
+          "diff": 0.01,
+          "pct_diff": 0.01,
+          "brier": null
+        }
+      }
+    },
+    {
+      "event_ticker": "KALSHI-AUDINR-DAILY",
+      "series_ticker": "KXAUDUSDAW*KXUSDINRAD",
+      "title": "AUD to INR Exchange Rate (AUD/USD \u00d7 USD/INR)",
+      "topic": "AUD/INR",
+      "market_type": "price_buckets",
+      "status": "active",
+      "close_time": "2026-12-31T22:00:00Z",
+      "result_value": null,
+      "snapshots_count": 6,
+      "latest_date": "2026-12-29",
+      "latest_implied": 60.885,
+      "latest_actual": 60.783,
+      "latest_diff": 0.1,
+      "latest_pct_diff": 0.16,
+      "mae": 0.08,
+      "mape": 0.13,
+      "brier_score": null,
+      "latest_brier": null,
+      "checkpoints": {
+        "30d": null,
+        "7d": {
+          "date": "2026-12-24",
+          "implied_value": 60.3825,
+          "actual_value": 60.315,
+          "diff": 0.07,
+          "pct_diff": 0.12,
+          "brier": null
+        },
+        "1d": {
+          "date": "2026-12-29",
+          "implied_value": 60.885,
+          "actual_value": 60.783,
+          "diff": 0.1,
+          "pct_diff": 0.16,
           "brier": null
         }
       }
@@ -93,9 +132,9 @@
       "status": "active",
       "close_time": "2027-01-27T18:59:00Z",
       "result_value": null,
-      "snapshots_count": 43,
-      "latest_date": "2026-12-28",
-      "latest_implied": 0.095,
+      "snapshots_count": 44,
+      "latest_date": "2026-12-29",
+      "latest_implied": 0.105,
       "latest_actual": null,
       "latest_diff": null,
       "latest_pct_diff": null,
@@ -125,14 +164,14 @@
       "status": "active",
       "close_time": "2027-01-01T05:00:00Z",
       "result_value": null,
-      "snapshots_count": 43,
-      "latest_date": "2026-12-28",
-      "latest_implied": 1614.9752,
-      "latest_actual": 1573.23,
-      "latest_diff": 41.75,
-      "latest_pct_diff": 2.65,
-      "mae": 62.91,
-      "mape": 3.92,
+      "snapshots_count": 44,
+      "latest_date": "2026-12-29",
+      "latest_implied": 1613.1549,
+      "latest_actual": 1575.77,
+      "latest_diff": 37.38,
+      "latest_pct_diff": 2.37,
+      "mae": 61.82,
+      "mape": 3.86,
       "brier_score": null,
       "latest_brier": null,
       "checkpoints": {
@@ -153,45 +192,6 @@
           "brier": null
         },
         "1d": null
-      }
-    },
-    {
-      "event_ticker": "KALSHI-AUDINR-DAILY",
-      "series_ticker": "KXAUDUSDAW*KXUSDINRAD",
-      "title": "AUD to INR Exchange Rate (AUD/USD \u00d7 USD/INR)",
-      "topic": "AUD/INR",
-      "market_type": "price_buckets",
-      "status": "active",
-      "close_time": "2026-12-25T22:00:00Z",
-      "result_value": null,
-      "snapshots_count": 5,
-      "latest_date": "2026-12-24",
-      "latest_implied": 60.3825,
-      "latest_actual": 60.315,
-      "latest_diff": 0.07,
-      "latest_pct_diff": 0.12,
-      "mae": 0.07,
-      "mape": 0.12,
-      "brier_score": null,
-      "latest_brier": null,
-      "checkpoints": {
-        "30d": null,
-        "7d": {
-          "date": "2026-12-18",
-          "implied_value": 59.5029,
-          "actual_value": 59.443,
-          "diff": 0.06,
-          "pct_diff": 0.1,
-          "brier": null
-        },
-        "1d": {
-          "date": "2026-12-24",
-          "implied_value": 60.3825,
-          "actual_value": 60.315,
-          "diff": 0.07,
-          "pct_diff": 0.12,
-          "brier": null
-        }
       }
     }
   ]
