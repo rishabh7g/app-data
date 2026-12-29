@@ -157,25 +157,25 @@
   ],
   "weekly_insight": null,
   "ai_forecast": {
-    "id": 13,
+    "id": 16,
     "topic": "AUD/INR",
-    "date_str": "2026-12-25",
+    "date_str": "2026-12-29",
     "horizon": "7d",
-    "bias": "neutral",
-    "confidence": 65,
-    "summary_text": "Muted changes across Fed hike expectations and stable crude oil drivers point to sideways movement for AUD/INR. Subdued US inflation projections offset Fed tightening pressure, keeping holiday trading tightly range-bound near 60.50.",
-    "invalidation_text": "A sharp breakout in crude oil prices or an unexpected shift in Fed rate expectations.",
-    "baseline_spot": 60.535,
-    "target_date_str": "2027-01-01",
+    "bias": "bearish",
+    "confidence": 62,
+    "summary_text": "Firm Fed hike expectations and stable crude prices continue to cap AUD upside against the rupee. Despite cooling US inflation prints, the pair faces modest downward pressure over the coming week.",
+    "invalidation_text": "A sharp drop in Fed hike expectations or a spike in global crude oil prices would flip this outlook.",
+    "baseline_spot": 60.783,
+    "target_date_str": "2027-01-05",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-25T00:15:38.027566+00:00",
+    "created_at": "2026-12-29T00:15:35.770554+00:00",
     "key_drivers": [
-      "High Fed rate hike odds (bearish)",
-      "Negative monthly US inflation forecast (bullish)",
-      "Stable WTI crude oil pricing (neutral)"
+      "Jan 2027 Fed hike probability at 89% (Bearish)",
+      "Moderating US inflation forecast (Bullish)",
+      "Easing WTI crude oil prices (Bearish)"
     ]
   }
 }
