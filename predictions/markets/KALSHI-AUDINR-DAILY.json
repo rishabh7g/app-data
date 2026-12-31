@@ -9,7 +9,7 @@
     "status": "active",
     "close_time": "2026-12-31T22:00:00Z",
     "result_value": null,
-    "updated_at": "2026-12-30T00:05:16.123429+00:00"
+    "updated_at": "2026-12-31T00:05:19.238113+00:00"
   },
   "snapshots": [
     {
@@ -109,64 +109,78 @@
       "avg_spread": 0.1,
       "low_liquidity": 1,
       "raw_prob_sum": 1.0
+    },
+    {
+      "id": 1857,
+      "date_str": "2026-12-31",
+      "ts": 1798675500,
+      "source": "kalshi",
+      "topic": "AUD/INR",
+      "event_ticker": "KALSHI-AUDINR-DAILY",
+      "implied_value": 60.4546,
+      "actual_value": 60.641,
+      "volume": 463.19,
+      "avg_spread": 0.7331,
+      "low_liquidity": 1,
+      "raw_prob_sum": 1.0
     }
   ],
   "signals": [
     {
-      "id": 660,
+      "id": 683,
       "topic": "AUD/INR",
       "signal_key": "fed_decision",
-      "date_str": "2026-12-30",
+      "date_str": "2026-12-31",
       "label": "Fed Rate Outlook \u00b7 Jan 2027",
-      "reading_text": "86% hike \u00b7 13% hold",
+      "reading_text": "88% hike \u00b7 11% hold",
       "impact_text": "Pressures AUD/INR",
       "impact_direction": "down",
       "raw_value": 1.0,
       "prev_raw_value": 1.0,
-      "prev_date_str": "2026-12-23",
+      "prev_date_str": "2026-12-24",
       "delta_7d": 0.0
     },
     {
-      "id": 664,
+      "id": 687,
       "topic": "AUD/INR",
       "signal_key": "us_inflation",
-      "date_str": "2026-12-30",
+      "date_str": "2026-12-31",
       "label": "US Inflation \u00b7 Jan 2027",
       "reading_text": "-0.11% monthly rise",
       "impact_text": "Eases Fed hike pressure",
       "impact_direction": "up",
-      "raw_value": -0.108,
-      "prev_raw_value": -0.085,
-      "prev_date_str": "2026-12-23",
-      "delta_7d": -0.023
+      "raw_value": -0.1095,
+      "prev_raw_value": -0.0885,
+      "prev_date_str": "2026-12-24",
+      "delta_7d": -0.021
     },
     {
-      "id": 667,
+      "id": 690,
       "topic": "AUD/INR",
       "signal_key": "crude_oil",
-      "date_str": "2026-12-30",
-      "label": "US Crude Supply \u00b7 30 Dec",
-      "reading_text": "425.4M barrels",
+      "date_str": "2026-12-31",
+      "label": "US Crude Supply \u00b7 06 Jan",
+      "reading_text": "427.8M barrels",
       "impact_text": "Higher oil can weaken INR",
       "impact_direction": "neutral",
-      "raw_value": 425.36,
-      "prev_raw_value": 422.275,
-      "prev_date_str": "2026-12-23",
-      "delta_7d": 3.085
+      "raw_value": 427.825,
+      "prev_raw_value": 422.295,
+      "prev_date_str": "2026-12-24",
+      "delta_7d": 5.53
     },
     {
-      "id": 670,
+      "id": 693,
       "topic": "AUD/INR",
       "signal_key": "oil_outlook",
-      "date_str": "2026-12-30",
+      "date_str": "2026-12-31",
       "label": "WTI Crude Oil \u00b7 Kalshi",
-      "reading_text": "$78.64/bbl (\u20b97,359/bbl)",
+      "reading_text": "$77.34/bbl (\u20b97,245/bbl)",
       "impact_text": "Steady oil \u00b7 neutral for INR",
       "impact_direction": "neutral",
-      "raw_value": 78.64,
-      "prev_raw_value": 84.2675,
-      "prev_date_str": "2026-12-23",
-      "delta_7d": -5.6275
+      "raw_value": 77.3375,
+      "prev_raw_value": 81.255,
+      "prev_date_str": "2026-12-24",
+      "delta_7d": -3.9175
     }
   ],
   "weekly_insight": null,
