@@ -10,7 +10,7 @@
       "status": "active",
       "close_time": "2027-01-04T23:30:00Z",
       "result_value": null,
-      "updated_at": "2027-01-01T00:05:57.735466+00:00"
+      "updated_at": "2027-01-02T00:05:57.535675+00:00"
     },
     {
       "event_ticker": "KXFEDDECISION-27JAN",
@@ -22,7 +22,7 @@
       "status": "active",
       "close_time": "2027-01-27T18:59:00Z",
       "result_value": null,
-      "updated_at": "2027-01-01T00:05:07.721667+00:00"
+      "updated_at": "2027-01-02T00:05:07.722666+00:00"
     },
     {
       "event_ticker": "KXETHY-27JAN0100",
@@ -31,10 +31,10 @@
       "topic": "ETH",
       "source": "kalshi",
       "market_type": "price_buckets",
-      "status": "active",
+      "status": "settled",
       "close_time": "2027-01-01T05:00:00Z",
       "result_value": null,
-      "updated_at": "2027-01-01T00:05:02.188953+00:00"
+      "updated_at": "2027-01-02T00:05:02.079940+00:00"
     },
     {
       "event_ticker": "KALSHI-AUDINR-DAILY",

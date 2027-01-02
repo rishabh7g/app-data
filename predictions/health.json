@@ -2,11 +2,11 @@
   "status": "ok",
   "start_date_utc": "2026-11-16",
   "latest_run": {
-    "id": 52,
-    "ran_at": "2027-01-01T00:08:29.525953+00:00",
+    "id": 53,
+    "ran_at": "2027-01-02T00:08:26.081045+00:00",
     "status": "ok",
     "events_synced": 3,
-    "snapshots_written": 95,
+    "snapshots_written": 96,
     "message": "Synced from 2026-11-16 onward"
   }
 }
