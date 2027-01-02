@@ -794,25 +794,25 @@
     "created_at": "2026-12-17T02:24:30.837104+00:00"
   },
   "ai_forecast": {
-    "id": 14,
+    "id": 17,
     "topic": "ETH",
-    "date_str": "2026-12-29",
+    "date_str": "2027-01-02",
     "horizon": "7d",
-    "bias": "bearish",
-    "confidence": 62,
-    "summary_text": "Aggressive monetary tightening expectations, marked by high odds of a January Fed hike and scarce rate cuts, outweigh cooling inflation. With equity and Bitcoin sentiment stagnant, ETH faces persistent liquidity headwinds over the next seven days.",
-    "invalidation_text": "A dovish pivot in Fed minutes or sharply falling rate hike odds would invalidate this bearish outlook.",
-    "baseline_spot": 1572.4,
-    "target_date_str": "2027-01-05",
+    "bias": "neutral",
+    "confidence": 65,
+    "summary_text": "Cooling inflation offers mild relief, but overwhelming odds of a January Fed rate hike alongside flat equity and Bitcoin forecasts point to sideways consolidation over the next seven days.",
+    "invalidation_text": "A sudden collapse in Fed hike expectations or an unexpected surge in crypto inflows would flip this outlook bullish.",
+    "baseline_spot": 1534.8,
+    "target_date_str": "2027-01-09",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-29T00:15:11.435650+00:00",
+    "created_at": "2027-01-02T00:15:19.253634+00:00",
     "key_drivers": [
-      "Fed Rate Outlook (89% hike odds - bearish)",
-      "Expected Fed Cuts (0.1 cuts priced - bearish)",
-      "US Inflation (-0.10% monthly drop - bullish)"
+      "Fed Jan 2027 hike odds at 91% (bearish)",
+      "Cooling monthly US inflation at -0.11% (bullish)",
+      "Flat Bitcoin and S&P 500 projections (neutral)"
     ]
   }
 }

@@ -724,25 +724,25 @@
     "created_at": "2026-12-13T00:21:16.027497+00:00"
   },
   "ai_forecast": {
-    "id": 15,
+    "id": 18,
     "topic": "WTI Oil",
-    "date_str": "2026-12-29",
+    "date_str": "2027-01-02",
     "horizon": "7d",
     "bias": "neutral",
-    "confidence": 65,
-    "summary_text": "Persistent transit disruptions in the Strait of Hormuz provide a strong geopolitical floor, but aggressive Fed rate-hike expectations and comfortable crude inventories cap immediate upside. Expect WTI to remain range-bound near the $80 mark over the next week.",
-    "invalidation_text": "A sudden diplomatic breakthrough reopening Hormuz transit or an acute supply outage would rapidly break the range.",
-    "baseline_spot": 80.12,
-    "target_date_str": "2027-01-05",
+    "confidence": 64,
+    "summary_text": "Severe Strait of Hormuz transit disruptions and cooling inflation support an elevated price floor for crude. However, aggressive Fed rate hike expectations and expanding US inventories cap substantial upside, keeping WTI rangebound near $80.",
+    "invalidation_text": "Rapid de-escalation in Middle East transit corridors or an unexpected Fed policy pause would break the current trading range.",
+    "baseline_spot": 80.64,
+    "target_date_str": "2027-01-09",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-29T00:15:23.293279+00:00",
+    "created_at": "2027-01-02T00:15:35.536540+00:00",
     "key_drivers": [
-      "Strait of Hormuz shipping disruptions (bullish)",
-      "Hawkish Fed rate hike outlook (bearish)",
-      "Stable OPEC cohesion and adequate US supply (neutral)"
+      "Strait of Hormuz transit disruption (Bullish)",
+      "Fed Jan 2027 rate hike pricing (Bearish)",
+      "Rising US commercial crude inventories (Bearish)"
     ]
   }
 }

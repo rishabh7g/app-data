@@ -185,25 +185,25 @@
   ],
   "weekly_insight": null,
   "ai_forecast": {
-    "id": 16,
+    "id": 19,
     "topic": "AUD/INR",
-    "date_str": "2026-12-29",
+    "date_str": "2027-01-02",
     "horizon": "7d",
-    "bias": "bearish",
+    "bias": "bullish",
     "confidence": 62,
-    "summary_text": "Firm Fed hike expectations and stable crude prices continue to cap AUD upside against the rupee. Despite cooling US inflation prints, the pair faces modest downward pressure over the coming week.",
-    "invalidation_text": "A sharp drop in Fed hike expectations or a spike in global crude oil prices would flip this outlook.",
-    "baseline_spot": 60.783,
-    "target_date_str": "2027-01-05",
+    "summary_text": "Surging crude oil prices heavily weigh on the import-dependent Indian rupee, while cooling US inflation bolsters broader commodity and risk appetite, tilting AUD/INR upward despite elevated Fed rate hike expectations.",
+    "invalidation_text": "A sudden collapse in oil prices or broad risk-off contagion weakening commodity currencies would invalidate this bullish bias.",
+    "baseline_spot": 60.625,
+    "target_date_str": "2027-01-09",
     "graded_at": null,
     "outcome_spot": null,
     "outcome_pct_change": null,
     "outcome_correct": null,
-    "created_at": "2026-12-29T00:15:35.770554+00:00",
+    "created_at": "2027-01-02T00:15:43.010006+00:00",
     "key_drivers": [
-      "Jan 2027 Fed hike probability at 89% (Bearish)",
-      "Moderating US inflation forecast (Bullish)",
-      "Easing WTI crude oil prices (Bearish)"
+      "WTI crude oil rally (bearish INR / bullish AUD/INR)",
+      "Contracting US monthly inflation (bullish AUD)",
+      "Sticky Fed hike expectations (bearish AUD)"
     ]
   }
 }

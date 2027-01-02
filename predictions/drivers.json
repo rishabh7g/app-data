@@ -65,25 +65,25 @@
         "neutral": 1
       },
       "ai_forecast": {
-        "id": 16,
+        "id": 19,
         "topic": "AUD/INR",
-        "date_str": "2026-12-29",
+        "date_str": "2027-01-02",
         "horizon": "7d",
-        "bias": "bearish",
+        "bias": "bullish",
         "confidence": 62,
-        "summary_text": "Firm Fed hike expectations and stable crude prices continue to cap AUD upside against the rupee. Despite cooling US inflation prints, the pair faces modest downward pressure over the coming week.",
-        "invalidation_text": "A sharp drop in Fed hike expectations or a spike in global crude oil prices would flip this outlook.",
-        "baseline_spot": 60.783,
-        "target_date_str": "2027-01-05",
+        "summary_text": "Surging crude oil prices heavily weigh on the import-dependent Indian rupee, while cooling US inflation bolsters broader commodity and risk appetite, tilting AUD/INR upward despite elevated Fed rate hike expectations.",
+        "invalidation_text": "A sudden collapse in oil prices or broad risk-off contagion weakening commodity currencies would invalidate this bullish bias.",
+        "baseline_spot": 60.625,
+        "target_date_str": "2027-01-09",
         "graded_at": null,
         "outcome_spot": null,
         "outcome_pct_change": null,
         "outcome_correct": null,
-        "created_at": "2026-12-29T00:15:35.770554+00:00",
+        "created_at": "2027-01-02T00:15:43.010006+00:00",
         "key_drivers": [
-          "Jan 2027 Fed hike probability at 89% (Bearish)",
-          "Moderating US inflation forecast (Bullish)",
-          "Easing WTI crude oil prices (Bearish)"
+          "WTI crude oil rally (bearish INR / bullish AUD/INR)",
+          "Contracting US monthly inflation (bullish AUD)",
+          "Sticky Fed hike expectations (bearish AUD)"
         ]
       },
       "ai_track_record": {
@@ -91,6 +91,28 @@
         "correct_count": 2,
         "hit_rate_pct": 66.7,
         "history": [
+          {
+            "id": 19,
+            "topic": "AUD/INR",
+            "date_str": "2027-01-02",
+            "horizon": "7d",
+            "bias": "bullish",
+            "confidence": 62,
+            "summary_text": "Surging crude oil prices heavily weigh on the import-dependent Indian rupee, while cooling US inflation bolsters broader commodity and risk appetite, tilting AUD/INR upward despite elevated Fed rate hike expectations.",
+            "invalidation_text": "A sudden collapse in oil prices or broad risk-off contagion weakening commodity currencies would invalidate this bullish bias.",
+            "baseline_spot": 60.625,
+            "target_date_str": "2027-01-09",
+            "graded_at": null,
+            "outcome_spot": null,
+            "outcome_pct_change": null,
+            "outcome_correct": null,
+            "created_at": "2027-01-02T00:15:43.010006+00:00",
+            "key_drivers": [
+              "WTI crude oil rally (bearish INR / bullish AUD/INR)",
+              "Contracting US monthly inflation (bullish AUD)",
+              "Sticky Fed hike expectations (bearish AUD)"
+            ]
+          },
           {
             "id": 16,
             "topic": "AUD/INR",
@@ -979,25 +1001,25 @@
         "neutral": 6
       },
       "ai_forecast": {
-        "id": 14,
+        "id": 17,
         "topic": "ETH",
-        "date_str": "2026-12-29",
+        "date_str": "2027-01-02",
         "horizon": "7d",
-        "bias": "bearish",
-        "confidence": 62,
-        "summary_text": "Aggressive monetary tightening expectations, marked by high odds of a January Fed hike and scarce rate cuts, outweigh cooling inflation. With equity and Bitcoin sentiment stagnant, ETH faces persistent liquidity headwinds over the next seven days.",
-        "invalidation_text": "A dovish pivot in Fed minutes or sharply falling rate hike odds would invalidate this bearish outlook.",
-        "baseline_spot": 1572.4,
-        "target_date_str": "2027-01-05",
+        "bias": "neutral",
+        "confidence": 65,
+        "summary_text": "Cooling inflation offers mild relief, but overwhelming odds of a January Fed rate hike alongside flat equity and Bitcoin forecasts point to sideways consolidation over the next seven days.",
+        "invalidation_text": "A sudden collapse in Fed hike expectations or an unexpected surge in crypto inflows would flip this outlook bullish.",
+        "baseline_spot": 1534.8,
+        "target_date_str": "2027-01-09",
         "graded_at": null,
         "outcome_spot": null,
         "outcome_pct_change": null,
         "outcome_correct": null,
-        "created_at": "2026-12-29T00:15:11.435650+00:00",
+        "created_at": "2027-01-02T00:15:19.253634+00:00",
         "key_drivers": [
-          "Fed Rate Outlook (89% hike odds - bearish)",
-          "Expected Fed Cuts (0.1 cuts priced - bearish)",
-          "US Inflation (-0.10% monthly drop - bullish)"
+          "Fed Jan 2027 hike odds at 91% (bearish)",
+          "Cooling monthly US inflation at -0.11% (bullish)",
+          "Flat Bitcoin and S&P 500 projections (neutral)"
         ]
       },
       "ai_track_record": {
@@ -1005,6 +1027,28 @@
         "correct_count": 0,
         "hit_rate_pct": 0.0,
         "history": [
+          {
+            "id": 17,
+            "topic": "ETH",
+            "date_str": "2027-01-02",
+            "horizon": "7d",
+            "bias": "neutral",
+            "confidence": 65,
+            "summary_text": "Cooling inflation offers mild relief, but overwhelming odds of a January Fed rate hike alongside flat equity and Bitcoin forecasts point to sideways consolidation over the next seven days.",
+            "invalidation_text": "A sudden collapse in Fed hike expectations or an unexpected surge in crypto inflows would flip this outlook bullish.",
+            "baseline_spot": 1534.8,
+            "target_date_str": "2027-01-09",
+            "graded_at": null,
+            "outcome_spot": null,
+            "outcome_pct_change": null,
+            "outcome_correct": null,
+            "created_at": "2027-01-02T00:15:19.253634+00:00",
+            "key_drivers": [
+              "Fed Jan 2027 hike odds at 91% (bearish)",
+              "Cooling monthly US inflation at -0.11% (bullish)",
+              "Flat Bitcoin and S&P 500 projections (neutral)"
+            ]
+          },
           {
             "id": 14,
             "topic": "ETH",
@@ -1984,25 +2028,25 @@
         "neutral": 6
       },
       "ai_forecast": {
-        "id": 15,
+        "id": 18,
         "topic": "WTI Oil",
-        "date_str": "2026-12-29",
+        "date_str": "2027-01-02",
         "horizon": "7d",
         "bias": "neutral",
-        "confidence": 65,
-        "summary_text": "Persistent transit disruptions in the Strait of Hormuz provide a strong geopolitical floor, but aggressive Fed rate-hike expectations and comfortable crude inventories cap immediate upside. Expect WTI to remain range-bound near the $80 mark over the next week.",
-        "invalidation_text": "A sudden diplomatic breakthrough reopening Hormuz transit or an acute supply outage would rapidly break the range.",
-        "baseline_spot": 80.12,
-        "target_date_str": "2027-01-05",
+        "confidence": 64,
+        "summary_text": "Severe Strait of Hormuz transit disruptions and cooling inflation support an elevated price floor for crude. However, aggressive Fed rate hike expectations and expanding US inventories cap substantial upside, keeping WTI rangebound near $80.",
+        "invalidation_text": "Rapid de-escalation in Middle East transit corridors or an unexpected Fed policy pause would break the current trading range.",
+        "baseline_spot": 80.64,
+        "target_date_str": "2027-01-09",
         "graded_at": null,
         "outcome_spot": null,
         "outcome_pct_change": null,
         "outcome_correct": null,
-        "created_at": "2026-12-29T00:15:23.293279+00:00",
+        "created_at": "2027-01-02T00:15:35.536540+00:00",
         "key_drivers": [
-          "Strait of Hormuz shipping disruptions (bullish)",
-          "Hawkish Fed rate hike outlook (bearish)",
-          "Stable OPEC cohesion and adequate US supply (neutral)"
+          "Strait of Hormuz transit disruption (Bullish)",
+          "Fed Jan 2027 rate hike pricing (Bearish)",
+          "Rising US commercial crude inventories (Bearish)"
         ]
       },
       "ai_track_record": {
@@ -2010,6 +2054,28 @@
         "correct_count": 2,
         "hit_rate_pct": 66.7,
         "history": [
+          {
+            "id": 18,
+            "topic": "WTI Oil",
+            "date_str": "2027-01-02",
+            "horizon": "7d",
+            "bias": "neutral",
+            "confidence": 64,
+            "summary_text": "Severe Strait of Hormuz transit disruptions and cooling inflation support an elevated price floor for crude. However, aggressive Fed rate hike expectations and expanding US inventories cap substantial upside, keeping WTI rangebound near $80.",
+            "invalidation_text": "Rapid de-escalation in Middle East transit corridors or an unexpected Fed policy pause would break the current trading range.",
+            "baseline_spot": 80.64,
+            "target_date_str": "2027-01-09",
+            "graded_at": null,
+            "outcome_spot": null,
+            "outcome_pct_change": null,
+            "outcome_correct": null,
+            "created_at": "2027-01-02T00:15:35.536540+00:00",
+            "key_drivers": [
+              "Strait of Hormuz transit disruption (Bullish)",
+              "Fed Jan 2027 rate hike pricing (Bearish)",
+              "Rising US commercial crude inventories (Bearish)"
+            ]
+          },
           {
             "id": 15,
             "topic": "WTI Oil",
